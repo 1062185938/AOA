@@ -1,0 +1,35 @@
+﻿核查项,历史 P2,S5-B 正式 P2,判定,证据
+运行标识,20261209-172746-GVwjcV / p2,run01/formal/P2-none-Q0-h0-v0,历史仅一份 checkpoint,run01/input_manifest.json
+训练模块来源,基于 f48c1deed 的历史 utils 副本,S5-B legacy/utils 的四个文件逐字节一致,公共辅助模块相同但训练入口不同,run01/input_manifest.json
+实际训练入口,main_p2.py 调用原 TripletModel.train,PackedFit.train 的批量 CUDA 图,实现不同,run01/training_backend_audit.json
+数据文件,rev2-sto-corrected/stride5 的五个 NPY,解析出的五个 NPY 路径相同,当前指纹存档且旧预测逐值重现,run01/input_manifest.json
+H.npy 校准,一次全局 STO 补偿加阵元 CPO/STO,直接复用同一已有 H.npy,训练时均不重新校准,run01/raw_csi_probe.csv
+原始索引与抽样,cf02–cf04 合并后每 5 取 1 并按时间排序,复用同批 16681 条记录和记录键,相同；论文 V-C 是 stride4,run01/input_manifest.json
+原始训练集,13345 条原始 indices 含当时全训练集,从 10676 训练与 2669 验证合并后用原 13345 条重训,正式训练样本及顺序逐值相同,run01/input_manifest.json
+评价测试集,原 3336 条索引的原始随机顺序,原 3336 条索引且顺序相同,与历史保存 test_chart.npz 逐值相同,run01/checkpoint_replay.csv
+验证划分,基线无独立验证集用于选模,S5-B 方向组扫参拆出 2669 条；正式 P2 无需选参,验证步骤没有改变正式 P2 训练样本或步数,run01/input_manifest.json
+划分随机种子,NumPy 10,NumPy 10,相同,run01/input_manifest.json
+初始化种子,PyTorch 10,PyTorch 10–19,比较范围实际不同,run01/seed_structure_and_mirror.csv
+CSI 特征,complex64 CIR 取幅度并按每条 416 维特征做 L2 归一化,同一计算函数先处理全体后逐条索引,训练和测试特征均逐元素相同,run01/input_manifest.json
+FCNet 结构,416→416→208→104→52→26→2；五层 ReLU 和线性输出,同一 FCNet 结构并按种子独立保存参数,相同,run01/input_manifest.json
+参数初始化,隐层 He；输出 Xavier；Linear 默认偏置,调用同一 FCNet 初始化,同一 seed 的 CPU RNG 消耗与采样重放相符,run01/sampler_replay.csv
+Tc,5 s,5 s,相同,run01/historical_seed10/main_p2.py
+Tf 和段界,∞；segment_start_idcs=[0],∞；[0],相同并允许跨采集段负例,run01/sampler_replay.csv
+Mt/Mb,0.5/0.5,0.5/0.5,相同,run01/historical_seed10/verified_metrics.json
+Mp 与 Pthr,3 dB 与 15 dB；均使用严格大于,3 dB 与 15 dB；均使用严格大于,逐记录 AP 及有向配对一致,run01/constraint_parity.json
+lambda_t,隐式 1,隐式 1,相同,run01/frozen_loss_parity_summary.json
+lambda_b/lambda_box,1/1,1/1,与论文 V-C 一致；公开代码注释中的 10 未生效,run01/historical_seed10/verified_metrics.json
+epoch_Lt_on,0,0,两轮均从第一轮使用三元组,run01/historical_seed10/main_p2.py
+AP 功率,8 通道×13 个复 CIR 抽头的 20 log10(norm),同样从未归一化的 CIR 算；向量化全部记录,原训练集 dB 逐值相同,run01/constraint_parity.json
+AP 编号与几何,H.npy 通道按 A/B/C/D 分块；已旋转二维 AP,复用相同 AP 数组和 H.npy 顺序,逐 AP 对号无差异,run01/ap_coordinate_mapping.csv
+坐标旋转与 LoS 边界框,同一 12° 旋转；A/C 一组框和 B/D 一组框,已旋转数据直接读入；两个不同矩形相同,相同；P2 不使用阵列朝向,run01/ap_coordinate_mapping.csv
+bb_src/box_mode,ap/1；最强合格 AP 对应框,ap/1 等效；存在合格 AP 则使用全 AP argmax 框,框 ID 及覆盖逐样本相同,run01/constraint_parity.json
+每 anchor 三元组数,1,1,相同,run01/sampler_replay.csv
+时间采样,同一 get_pos_neg_edges 和 get_triplet_batch；anchor 随机排列,同函数预生成相同顺序的调度,十个种子第一轮三元组 SHA-256 匹配,run01/sampler_replay.csv
+batch 与 epoch,100 anchors；100 epochs,100 anchors；100 epochs,相同；正式每轮都是 134 步,run01/training_loss_history.csv
+学习率与调度,Adam 初始 0.001；StepLR 每 25 轮乘 0.1,capturable Adam；相同步点更新 GPU float32 学习率,数值计划相同；优化器执行路径不同,run01/training_backend_audit.json
+网络前向与批处理,动态去重后 nn.Linear；逐组运行,去重后补齐到 300；逐 seed baddbmm；掩码排除填充记录,数学式相同；FP32 运算和归约路径不同,run01/frozen_loss_parity_summary.json
+损失归一化,Lt 按锚；Lbi 按有效有向 AP 对；Lbox 按入框记录,Lt/Lbi/Lbox 的有效分母相同；张量掩码归约,冻结权重和同批次逐项核验,run01/frozen_checkpoint_loss_parity.csv
+checkpoint 选择,100 轮最后权重，无最佳轮筛选,100 轮最后权重，无最佳轮筛选,相同,run01/historical_seed10/verified_metrics.json
+定位与结构评价,原始二维输出；无 affine；MDE/P95 与旧 TW/CT/KS/RD,原始二维输出；同一 MDE/P95/TW/CT/KS/RD 加 KNN@10,正式定位口径相同,run01/seed_structure_and_mirror.csv
+历史训练追踪,仅每轮总损失未保存分项与梯度,S5-B 保存各项每轮均值与抽查初始及后期的梯度,历史轨迹存在记录限制；冻结快照已用同批重算,run01/loss_gradient_summary.csv

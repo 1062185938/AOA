@@ -1,0 +1,8 @@
+{
+  "baseline_dir": "../S5B_joint_training",
+  "audit_manifest": "../P2_baseline_audit/run01/input_manifest.json",
+  "output": "run01",
+  "controls": ["B1", "B2", "P2", "D2", "D4", "D6", "D6_CSI"],
+  "groups": {"D7": [1, 0], "D8": [0, 1], "D9": [1, 1]},
+  "paired_seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+}

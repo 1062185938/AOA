@@ -1,0 +1,17 @@
+{
+  "tf_version": "2.20.0",
+  "record_count": 9,
+  "spec_sha256": "9a1d3c1c8edb39691c2c28f1dba61c85d70fce95aa38bcfb2669c822cb450b5d",
+  "offset_sha256": {
+    "reftx-offsets-dichasus-cf02.json": "bf0b9e24a1f727aa448f6ba3441a8f24eff0c9b2d8b85f5b24e6fdf9f246b6b8",
+    "reftx-offsets-dichasus-cf03.json": "a4ed87da8a4f205d452d5c9a7c37c7e84e57c643182550a3146a8f0ed8b6a55e",
+    "reftx-offsets-dichasus-cf04.json": "932faa97ff4684c953c00124c5d29085ac536627788fbb9a43de06ed4a2ed8a6"
+  },
+  "calibration_metadata_md5_matches_history": {
+    "spec.json": true,
+    "reftx-offsets-dichasus-cf02.json": true,
+    "reftx-offsets-dichasus-cf03.json": true,
+    "reftx-offsets-dichasus-cf04.json": true
+  },
+  "raw_positions_read": false
+}

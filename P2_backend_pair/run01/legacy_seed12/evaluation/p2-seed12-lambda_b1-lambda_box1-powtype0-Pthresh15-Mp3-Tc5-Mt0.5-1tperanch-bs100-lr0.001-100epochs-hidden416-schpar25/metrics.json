@@ -1,0 +1,25 @@
+{
+  "seed": 12,
+  "split_seed": 10,
+  "device": "cuda:0",
+  "data_dir": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5",
+  "learning_type": "Triplet",
+  "affine_aligned": false,
+  "lambda_b": 1,
+  "lambda_box": 1,
+  "total_samples": 16681,
+  "train_samples": 13345,
+  "test_samples": 3336,
+  "epochs": 100,
+  "batch_size": 100,
+  "learning_rate": 0.001,
+  "triplet_time_window": 5,
+  "triplet_margin": 0.5,
+  "final_train_loss": 0.06037568300962448,
+  "metrics": {
+    "TW": 0.9627598398095633,
+    "CT": 0.9764766615114553,
+    "KS": 0.29079118371009827,
+    "RD": 0.8799387213412927
+  }
+}

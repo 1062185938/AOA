@@ -1,0 +1,169 @@
+{
+  "files": [
+    {
+      "file_id": "cf02",
+      "records": 18602,
+      "first_timestamp_s": 25106.904296875,
+      "last_timestamp_s": 26048.0390625,
+      "median_step_ms": 48.828125,
+      "duplicate_timestamps": 0,
+      "nonfinite_csi_records": 0,
+      "nonfinite_position_records": 0,
+      "nonfinite_snr_values": 0,
+      "stride5_exact_matches": 3721
+    },
+    {
+      "file_id": "cf03",
+      "records": 22643,
+      "first_timestamp_s": 26291.544921875,
+      "last_timestamp_s": 27477.9609375,
+      "median_step_ms": 48.828125,
+      "duplicate_timestamps": 0,
+      "nonfinite_csi_records": 0,
+      "nonfinite_position_records": 0,
+      "nonfinite_snr_values": 0,
+      "stride5_exact_matches": 4528
+    },
+    {
+      "file_id": "cf04",
+      "records": 42158,
+      "first_timestamp_s": 27744.0234375,
+      "last_timestamp_s": 30306.599609375,
+      "median_step_ms": 48.828125,
+      "duplicate_timestamps": 0,
+      "nonfinite_csi_records": 0,
+      "nonfinite_position_records": 0,
+      "nonfinite_snr_values": 0,
+      "stride5_exact_matches": 8432
+    }
+  ],
+  "records": 83403,
+  "ordered_csi_shape": [
+    83403,
+    4,
+    2,
+    4,
+    1024
+  ],
+  "stride5_saved_arrays": {
+    "AP_pos.npy": {
+      "shape": [
+        4,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "bounding_boxes_APs.npy": {
+      "shape": [
+        4,
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    "H.npy": {
+      "shape": [
+        16681,
+        32,
+        13
+      ],
+      "dtype": "complex64"
+    },
+    "timestamps.npy": {
+      "shape": [
+        16681
+      ],
+      "dtype": "float32"
+    },
+    "UE_pos.npy": {
+      "shape": [
+        16681,
+        3
+      ],
+      "dtype": "float64"
+    }
+  },
+  "stride5_exact_matches": 16681,
+  "subcarrier_spacing_hz": 48882.6815625,
+  "native_to_physical_inverse_checks": "passed for every record",
+  "input_file_size_and_mtime": {
+    "config.json": [
+      292,
+      1797521412906656347
+    ],
+    "/mnt/sda2/mydata/CSI_data/spec.json": [
+      4231,
+      1796780594407888500
+    ],
+    "/mnt/sda2/mydata/CSI_data/reftx-offsets-dichasus-cf02.json": [
+      1833,
+      1796709069706257200
+    ],
+    "/mnt/sda2/mydata/CSI_data/reftx-offsets-dichasus-cf03.json": [
+      1834,
+      1796709083815848700
+    ],
+    "/mnt/sda2/mydata/CSI_data/reftx-offsets-dichasus-cf04.json": [
+      1841,
+      1796709088350129200
+    ],
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/main.py": [
+      15504,
+      1796790198323057630
+    ],
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/preprocess_dichasus.py": [
+      8023,
+      1796790495941403778
+    ],
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/README.md": [
+      3887,
+      1796790495941403778
+    ],
+    "/mnt/sda2/mydata/CSI_data/dichasus-cf02.tfrecords": [
+      4885294444,
+      1796708456657981500
+    ],
+    "/mnt/sda2/mydata/CSI_data/dichasus-cf03.tfrecords": [
+      5946549946,
+      1796714959958302200
+    ],
+    "/mnt/sda2/mydata/CSI_data/dichasus-cf04.tfrecords": [
+      11071618276,
+      1796724108004323100
+    ],
+    "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/AP_pos.npy": [
+      224,
+      1796790688854729700
+    ],
+    "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/bounding_boxes_APs.npy": [
+      256,
+      1796790688992455500
+    ],
+    "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/H.npy": [
+      55514496,
+      1796790688991583700
+    ],
+    "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/timestamps.npy": [
+      66852,
+      1796790688992196400
+    ],
+    "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/UE_pos.npy": [
+      400472,
+      1796790688823431800
+    ]
+  },
+  "small_input_sha256": {
+    "config.json": "b2a7b4e17d5bdd17ed206fbef66e9b40eecc1f9af7dbe8cd111fe25d664aca07",
+    "/mnt/sda2/mydata/CSI_data/spec.json": "9a1d3c1c8edb39691c2c28f1dba61c85d70fce95aa38bcfb2669c822cb450b5d",
+    "/mnt/sda2/mydata/CSI_data/reftx-offsets-dichasus-cf02.json": "bf0b9e24a1f727aa448f6ba3441a8f24eff0c9b2d8b85f5b24e6fdf9f246b6b8",
+    "/mnt/sda2/mydata/CSI_data/reftx-offsets-dichasus-cf03.json": "a4ed87da8a4f205d452d5c9a7c37c7e84e57c643182550a3146a8f0ed8b6a55e",
+    "/mnt/sda2/mydata/CSI_data/reftx-offsets-dichasus-cf04.json": "932faa97ff4684c953c00124c5d29085ac536627788fbb9a43de06ed4a2ed8a6",
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/main.py": "3e16b29d348c6ad00390ab8cff61e2e24f7294ca2ff8fa5690c35a23365a599a",
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/preprocess_dichasus.py": "4fc07ba5df71cb66dacf71f4fbfcecab49b7d5f779e46c1027c0c0f333d36791",
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/README.md": "1cee1df96944be8bb3a5ea9dc9a82dcd8b2ffcc6e09e870a1ba927373fbb29f2"
+  },
+  "versions": {
+    "tensorflow": "2.20.0",
+    "numpy": "2.2.6"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "raw_records": 18602,
+  "pilot_samples": 2067,
+  "timestamp_span_s": [
+    25106.904296875,
+    26047.703125
+  ],
+  "raw_timestamp_duplicate_keys": 0,
+  "stride5_join": {
+    "matched": 414,
+    "ambiguous": 0,
+    "not_in_stride5": 1653
+  },
+  "b1_and_p2_test_indices_identical": true,
+  "b1_matched_test": 97,
+  "p2_matched_test": 97,
+  "versions": {
+    "numpy": "2.2.6",
+    "tensorflow": "2.20.0"
+  },
+  "carrier_hz": 1272000000.0,
+  "bandwidth_hz": 50055865.92,
+  "wavelength_m": 0.23568589465408804,
+  "spacing_over_lambda": [
+    0.5006663643286183,
+    0.5006663643286183,
+    0.5006663643286183,
+    0.5006663643286183
+  ],
+  "tachy_interp_age_p95_s": 0.03749356865882873,
+  "geometry": {
+    "mapping": [
+      [
+        [
+          6,
+          2,
+          16,
+          18
+        ],
+        [
+          28,
+          5,
+          10,
+          14
+        ]
+      ],
+      [
+        [
+          24,
+          8,
+          22,
+          15
+        ],
+        [
+          30,
+          26,
+          21,
+          25
+        ]
+      ],
+      [
+        [
+          3,
+          7,
+          1,
+          12
+        ],
+        [
+          0,
+          13,
+          31,
+          29
+        ]
+      ],
+      [
+        [
+          20,
+          11,
+          9,
+          27
+        ],
+        [
+          19,
+          4,
+          23,
+          17
+        ]
+      ]
+    ],
+    "right": [
+      [
+        -0.8930396875655926,
+        -0.4494199726673878,
+        -0.022400995522362008
+      ],
+      [
+        -0.6055159706943434,
+        0.7958209900554226,
+        0.00440011605459143
+      ],
+      [
+        -0.9774729536975516,
+        0.21099416187231038,
+        0.005299853355086469
+      ],
+      [
+        0.08399703495699813,
+        0.9963648289422967,
+        0.014199498766540159
+      ]
+    ],
+    "front": [
+      [
+        -0.4499776051718721,
+        0.8924555835908796,
+        0.03229839254900326
+      ],
+      [
+        0.7957903351850685,
+        0.6052926487654209,
+        0.018399776536070948
+      ],
+      [
+        0.21110378829147164,
+        0.9773175381205838,
+        0.016900303278663525
+      ],
+      [
+        0.9936909127381542,
+        -0.0847992245146377,
+        0.07339932876620764
+      ]
+    ],
+    "up": [
+      [
+        -0.0020000116701021425,
+        -0.03720021706389985,
+        0.9993058309665355
+      ],
+      [
+        -0.007499697580792459,
+        -0.020599169355243287,
+        0.9997596855035067
+      ],
+      [
+        -0.0048997802252868814,
+        -0.016299268912689013,
+        0.9998551525029291
+      ],
+      [
+        -0.07470304570526137,
+        -0.01140046480642543,
+        0.9971406542532278
+      ]
+    ],
+    "centers": [
+      [
+        2.6747,
+        -13.8973,
+        1.5601
+      ],
+      [
+        -11.2503,
+        -9.689,
+        1.5336
+      ],
+      [
+        -1.5314,
+        -15.0595,
+        1.5772
+      ],
+      [
+        -12.6844,
+        -4.4833,
+        1.7898
+      ]
+    ],
+    "spacing": [
+      0.118,
+      0.118,
+      0.118,
+      0.118
+    ],
+    "names": [
+      "Antenna Array A",
+      "Antenna Array B",
+      "Antenna Array C",
+      "Antenna Array D"
+    ]
+  },
+  "input_stat_before_and_after": {
+    "/mnt/sda2/mydata/CSI_data/dichasus-cf02.tfrecords": [
+      4885294444,
+      1796708456657981500
+    ],
+    "/mnt/sda2/mydata/CSI_data/spec.json": [
+      4231,
+      1796780594407888500
+    ],
+    "/mnt/sda2/mydata/CSI_data/reftx-offsets-dichasus-cf02.json": [
+      1833,
+      1796709069706257200
+    ],
+    "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/timestamps.npy": [
+      66852,
+      1796790688992196400
+    ],
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/b1-rev2-20261209-122859-OMBSvq/stride5/seed10/evaluation/b1-stride5-seed10-Tc5-Mt0.5-1tperanch-bs100-lr0.001-100epochs-hidden416-schpar25/test_chart.npz": [
+      88217,
+      1796790718286945151
+    ],
+    "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/evaluation/p2-stride5-seed10-lambda_b1-lambda_box1-powtype0-Pthresh15-Mp3-Tc5-Mt0.5-1tperanch-bs100-lr0.001-100epochs-hidden416-schpar25/test_chart.npz": [
+      87303,
+      1796808557375953685
+    ]
+  },
+  "sha256": {
+    "spec.json": "9a1d3c1c8edb39691c2c28f1dba61c85d70fce95aa38bcfb2669c822cb450b5d",
+    "reftx-offsets-dichasus-cf02.json": "bf0b9e24a1f727aa448f6ba3441a8f24eff0c9b2d8b85f5b24e6fdf9f246b6b8",
+    "config.json": "bf67a1c7f7a7950a6032038f183fa69c8c31e6e4a1bd244ff852afd086b53950"
+  },
+  "synthetic_sign_and_common_phase_invariance": "passed"
+}

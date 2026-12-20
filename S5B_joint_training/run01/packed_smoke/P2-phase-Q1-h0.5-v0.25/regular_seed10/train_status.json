@@ -1,0 +1,26 @@
+{
+  "base": "P2",
+  "direction": "phase",
+  "quality": "Q1",
+  "lambda_h": 0.5,
+  "lambda_v": 0.25,
+  "seed": 10,
+  "stage": "scan",
+  "epochs_completed": 3,
+  "steps": 107,
+  "nonfinite": false,
+  "seconds": 1.855,
+  "b2_reference_indices": [
+    1158,
+    9563,
+    4793,
+    5768,
+    11755,
+    14289,
+    10487,
+    1213,
+    11991,
+    457
+  ],
+  "epoch1_triplets_sha256": "70da45c47752b0a54a86b48b6ef78a699e5cdbab77d60d241f9d3798669254de"
+}

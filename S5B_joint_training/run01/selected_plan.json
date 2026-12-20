@@ -1,0 +1,428 @@
+{
+  "methods": {
+    "B1": {
+      "base": "B1",
+      "direction": "none",
+      "quality": "Q0",
+      "lambda_h": 0.0,
+      "lambda_v": 0.0
+    },
+    "B2": {
+      "base": "B1",
+      "direction": "none",
+      "quality": "Q0",
+      "lambda_h": 0.0,
+      "lambda_v": 0.0
+    },
+    "P2": {
+      "base": "P2",
+      "direction": "none",
+      "quality": "Q0",
+      "lambda_h": 0.0,
+      "lambda_v": 0.0
+    },
+    "D1": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q0",
+      "lambda_h": 1,
+      "lambda_v": 0.0
+    },
+    "D2": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q1",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    },
+    "D4": {
+      "base": "B1",
+      "direction": "phase",
+      "quality": "Q1",
+      "lambda_h": 1,
+      "lambda_v": 0.0
+    },
+    "D6": {
+      "base": "P2",
+      "direction": "phase",
+      "quality": "Q1",
+      "lambda_h": 2,
+      "lambda_v": 0.0
+    },
+    "D3": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q1",
+      "lambda_h": 5,
+      "lambda_v": 0.5
+    },
+    "D5": {
+      "base": "B1",
+      "direction": "phase",
+      "quality": "Q1",
+      "lambda_h": 1,
+      "lambda_v": 0.1
+    },
+    "D1_CSI": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q0",
+      "lambda_h": 1,
+      "lambda_v": 0.0
+    },
+    "D2_CSI": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q1",
+      "lambda_h": 2,
+      "lambda_v": 0.0
+    },
+    "D4_CSI": {
+      "base": "B1",
+      "direction": "phase",
+      "quality": "Q1",
+      "lambda_h": 0.5,
+      "lambda_v": 0.0
+    },
+    "D6_CSI": {
+      "base": "P2",
+      "direction": "phase",
+      "quality": "Q1",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    },
+    "D3_CSI": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q1",
+      "lambda_h": 2,
+      "lambda_v": 1.0
+    },
+    "D5_CSI": {
+      "base": "B1",
+      "direction": "phase",
+      "quality": "Q1",
+      "lambda_h": 0.5,
+      "lambda_v": 0.05
+    },
+    "Q0": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q0",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    },
+    "Q1": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q1",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    },
+    "Q2": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q2",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    },
+    "Q3": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q3",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    },
+    "Q4": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q4",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    },
+    "Q5": {
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q5",
+      "lambda_h": 5,
+      "lambda_v": 0.0
+    }
+  },
+  "choices": {
+    "val_xy": {
+      "D1": {
+        "method": "D1",
+        "key": "B1-cos-Q0-h1-v0",
+        "base": "B1",
+        "direction": "cos",
+        "quality": "Q0",
+        "lambda_h": 1,
+        "lambda_v": 0.0,
+        "val_triplet": 0.07169169932603836,
+        "val_phase_h_2ap": 0.1896347999572754,
+        "val_mde_m": 1.8317807912826538,
+        "val_p95_m": 6.245725154876709,
+        "csi_score": 1.1927800372370976
+      },
+      "D2": {
+        "method": "D2",
+        "key": "B1-cos-Q1-h5-v0",
+        "base": "B1",
+        "direction": "cos",
+        "quality": "Q1",
+        "lambda_h": 5,
+        "lambda_v": 0.0,
+        "val_triplet": 0.0578627847135067,
+        "val_phase_h_2ap": 0.02821688912808895,
+        "val_mde_m": 0.44407519698143005,
+        "val_p95_m": 0.8689501285552979,
+        "csi_score": 0.8300115856290078
+      },
+      "D4": {
+        "method": "D4",
+        "key": "B1-phase-Q1-h1-v0",
+        "base": "B1",
+        "direction": "phase",
+        "quality": "Q1",
+        "lambda_h": 1,
+        "lambda_v": 0.0,
+        "val_triplet": 0.05698474869132042,
+        "val_phase_h_2ap": 0.0279568862169981,
+        "val_mde_m": 0.43881702423095703,
+        "val_p95_m": 0.8563600778579712,
+        "csi_score": 0.8175953623699468
+      },
+      "D6": {
+        "method": "D6",
+        "key": "P2-phase-Q1-h2-v0",
+        "base": "P2",
+        "direction": "phase",
+        "quality": "Q1",
+        "lambda_h": 2,
+        "lambda_v": 0.0,
+        "val_triplet": 0.06108884885907173,
+        "val_phase_h_2ap": 0.03139004111289978,
+        "val_mde_m": 0.4850327670574188,
+        "val_p95_m": 0.9785926938056946,
+        "csi_score": 0.7773500305173404
+      },
+      "D3": {
+        "method": "D3",
+        "key": "B1-cos-Q1-h5-v0.5",
+        "base": "B1",
+        "direction": "cos",
+        "quality": "Q1",
+        "lambda_h": 5,
+        "lambda_v": 0.5,
+        "val_triplet": 0.05625079572200775,
+        "val_phase_h_2ap": 0.02808377332985401,
+        "val_mde_m": 0.4422207176685333,
+        "val_p95_m": 0.868628203868866,
+        "csi_score": 0.8075824723035419
+      },
+      "D5": {
+        "method": "D5",
+        "key": "B1-phase-Q1-h1-v0.1",
+        "base": "B1",
+        "direction": "phase",
+        "quality": "Q1",
+        "lambda_h": 1,
+        "lambda_v": 0.1,
+        "val_triplet": 0.05438177287578583,
+        "val_phase_h_2ap": 0.027759937569499016,
+        "val_mde_m": 0.43449777364730835,
+        "val_p95_m": 0.8491668105125427,
+        "csi_score": 0.7813968541318709
+      }
+    },
+    "val_csi": {
+      "D1": {
+        "method": "D1",
+        "key": "B1-cos-Q0-h1-v0",
+        "base": "B1",
+        "direction": "cos",
+        "quality": "Q0",
+        "lambda_h": 1,
+        "lambda_v": 0.0,
+        "val_triplet": 0.07169169932603836,
+        "val_phase_h_2ap": 0.1896347999572754,
+        "val_mde_m": 1.8317807912826538,
+        "val_p95_m": 6.245725154876709,
+        "csi_score": 1.1927800372370976
+      },
+      "D2": {
+        "method": "D2",
+        "key": "B1-cos-Q1-h2-v0",
+        "base": "B1",
+        "direction": "cos",
+        "quality": "Q1",
+        "lambda_h": 2,
+        "lambda_v": 0.0,
+        "val_triplet": 0.05585075542330742,
+        "val_phase_h_2ap": 0.032446980476379395,
+        "val_mde_m": 0.44866111874580383,
+        "val_p95_m": 0.8943356871604919,
+        "csi_score": 0.8066890065682284
+      },
+      "D4": {
+        "method": "D4",
+        "key": "B1-phase-Q1-h0.5-v0",
+        "base": "B1",
+        "direction": "phase",
+        "quality": "Q1",
+        "lambda_h": 0.5,
+        "lambda_v": 0.0,
+        "val_triplet": 0.05583352595567703,
+        "val_phase_h_2ap": 0.031027045100927353,
+        "val_mde_m": 0.4406743347644806,
+        "val_p95_m": 0.8706865310668945,
+        "csi_score": 0.8049415707005573
+      },
+      "D6": {
+        "method": "D6",
+        "key": "P2-phase-Q1-h5-v0",
+        "base": "P2",
+        "direction": "phase",
+        "quality": "Q1",
+        "lambda_h": 5,
+        "lambda_v": 0.0,
+        "val_triplet": 0.061841703951358795,
+        "val_phase_h_2ap": 0.027939779683947563,
+        "val_mde_m": 0.5077183842658997,
+        "val_p95_m": 0.9972873330116272,
+        "csi_score": 0.7747325240672396
+      },
+      "D3": {
+        "method": "D3",
+        "key": "B1-cos-Q1-h2-v1",
+        "base": "B1",
+        "direction": "cos",
+        "quality": "Q1",
+        "lambda_h": 2,
+        "lambda_v": 1.0,
+        "val_triplet": 0.05620555207133293,
+        "val_phase_h_2ap": 0.03245851397514343,
+        "val_mde_m": 0.459083616733551,
+        "val_p95_m": 0.9140855073928833,
+        "csi_score": 0.8116067426370279
+      },
+      "D5": {
+        "method": "D5",
+        "key": "B1-phase-Q1-h0.5-v0.05",
+        "base": "B1",
+        "direction": "phase",
+        "quality": "Q1",
+        "lambda_h": 0.5,
+        "lambda_v": 0.05,
+        "val_triplet": 0.055685143917798996,
+        "val_phase_h_2ap": 0.030778001993894577,
+        "val_mde_m": 0.4431625306606293,
+        "val_p95_m": 0.861138641834259,
+        "csi_score": 0.8026253135134375
+      }
+    }
+  },
+  "best_direction_val_xy": "D5",
+  "quality_base": "D2",
+  "quality_validation": [
+    {
+      "method": "Q0",
+      "key": "B1-cos-Q0-h5-v0",
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q0",
+      "lambda_h": 5,
+      "lambda_v": 0.0,
+      "val_triplet": 0.08766689896583557,
+      "val_phase_h_2ap": 0.1990748792886734,
+      "val_mde_m": 1.9901059865951538,
+      "val_p95_m": 7.293788433074951,
+      "csi_score": 1.4236894546309322
+    },
+    {
+      "method": "Q1",
+      "key": "B1-cos-Q1-h5-v0",
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q1",
+      "lambda_h": 5,
+      "lambda_v": 0.0,
+      "val_triplet": 0.0578627847135067,
+      "val_phase_h_2ap": 0.02821688912808895,
+      "val_mde_m": 0.44407519698143005,
+      "val_p95_m": 0.8689501285552979,
+      "csi_score": 0.8300115856290078
+    },
+    {
+      "method": "Q2",
+      "key": "B1-cos-Q2-h5-v0",
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q2",
+      "lambda_h": 5,
+      "lambda_v": 0.0,
+      "val_triplet": 0.05838034301996231,
+      "val_phase_h_2ap": 0.028279557824134827,
+      "val_mde_m": 0.45106586813926697,
+      "val_p95_m": 0.8834247589111328,
+      "csi_score": 0.8372340418989161
+    },
+    {
+      "method": "Q3",
+      "key": "B1-cos-Q3-h5-v0",
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q3",
+      "lambda_h": 5,
+      "lambda_v": 0.0,
+      "val_triplet": 0.0563383623957634,
+      "val_phase_h_2ap": 0.028414111584424973,
+      "val_mde_m": 0.44109681248664856,
+      "val_p95_m": 0.8897186517715454,
+      "csi_score": 0.8091442930107382
+    },
+    {
+      "method": "Q4",
+      "key": "B1-cos-Q4-h5-v0",
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q4",
+      "lambda_h": 5,
+      "lambda_v": 0.0,
+      "val_triplet": 0.057272858917713165,
+      "val_phase_h_2ap": 0.027686692774295807,
+      "val_mde_m": 0.4439689517021179,
+      "val_p95_m": 0.898283839225769,
+      "csi_score": 0.8212916394702986
+    },
+    {
+      "method": "Q5",
+      "key": "B1-cos-Q5-h5-v0",
+      "base": "B1",
+      "direction": "cos",
+      "quality": "Q5",
+      "lambda_h": 5,
+      "lambda_v": 0.0,
+      "val_triplet": 0.055634576827287674,
+      "val_phase_h_2ap": 0.026990804821252823,
+      "val_mde_m": 0.43786144256591797,
+      "val_p95_m": 0.8602117896080017,
+      "csi_score": 0.7979008351260927
+    }
+  ],
+  "formal_seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "scan_seed": 10,
+  "training_backend": "packed",
+  "data_access": "test indices checked during preparation; no test predictions or scores before plan lock"
+}

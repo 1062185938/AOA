@@ -1,0 +1,19 @@
+{
+  "geometry_path": "../S1_raw_geometry/run01/geometry.json",
+  "pairs_path": "../S1_raw_geometry/run01/adjacent_pairs.csv",
+  "s1_records_path": "../S1_raw_geometry/run01/all_records_metadata.npz",
+  "s2_phase_path": "../S2_pair_phase/run01/phase_observations.npz",
+  "raw_dir": "/mnt/sda2/mydata/CSI_data",
+  "b1_test_chart": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/b1-rev2-20261209-122859-OMBSvq/stride5/seed10/evaluation/*/test_chart.npz",
+  "p2_test_chart": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/evaluation/*/test_chart.npz",
+  "validation_fraction_of_original_train_per_file": 0.2,
+  "distance_edges_m": [0, 3, 5, 8, 11, 14, null],
+  "azimuth_edges_deg": [-180, -60, -30, 0, 30, 60, 180],
+  "r_edges": [0, 0.2, 0.4, 0.6, 0.7, 0.8, 0.9, 0.95, 0.98, 1],
+  "snr_edges": [null, 0, 5, 10, 15, 20, 25, null],
+  "r_thresholds": [0, 0.5, 0.7, 0.8, 0.85, 0.9, 0.95, 0.97],
+  "snr_thresholds": [-5, 0, 5, 10, 15, 20, 25],
+  "joint_thresholds": [[0.8, 0.5, 5], [0.85, 0.65, 8], [0.9, 0.7, 10], [0.9, 0.8, 10], [0.95, 0.8, 15], [0.95, 0.9, 15]],
+  "theory_chunk": 512,
+  "figure_stride": 9
+}

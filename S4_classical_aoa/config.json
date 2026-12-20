@@ -1,0 +1,11 @@
+{
+  "s1_dir": "../S1_raw_geometry",
+  "s3_observations": "../S3_geometry_phase/run01/s3_observations.npz",
+  "raw_dir": "/mnt/sda2/mydata/CSI_data",
+  "file_ids": ["cf02", "cf03", "cf04"],
+  "batch_size": 64,
+  "s3_gate": {"h_mean_r_sub": 0.9, "h_r_pair": 0.8, "ap_snr": 10},
+  "vertical_candidates": {"v_mean_r_sub": [0, 0.7, 0.85, 0.9, 0.95], "v_r_pair": [0, 0.55, 0.7, 0.8, 0.9], "v_snr": [null, 5, 10, 15]},
+  "validation_min_retention_of_s3_gate": 0.5,
+  "figure_stride": 9
+}

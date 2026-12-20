@@ -1,0 +1,24 @@
+{
+  "records": 16681,
+  "torch_empty_axis_tests": [
+    "cos_both",
+    "cos_horizontal_only",
+    "cos_empty",
+    "phase_both",
+    "phase_horizontal_only",
+    "phase_empty"
+  ],
+  "grid_direct_max_absolute_difference": {
+    "G1": 7.974725924064785e-08,
+    "G2": 5.032865146858967e-08,
+    "G3": 9.34553292530893e-08,
+    "G4": 6.895061566147831e-08,
+    "G5": 1.616369311729926e-07,
+    "G6": 1.616369311729926e-07,
+    "G7": 8.149688044550851e-08,
+    "G5_exact": 1.5666795438740166e-07,
+    "G6_exact": 2.1934056659844714e-07
+  },
+  "jacobian_finite_difference": true,
+  "phase_equivalence_128_bins": true
+}

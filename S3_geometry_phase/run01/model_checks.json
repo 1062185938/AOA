@@ -1,0 +1,53 @@
+{
+  "records": 83403,
+  "groups": [
+    "E0",
+    "E1",
+    "E2"
+  ],
+  "fused_methods": [
+    "M1",
+    "M2"
+  ],
+  "pair_shape": [
+    83403,
+    3,
+    4,
+    6
+  ],
+  "records_behind_ap": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "range_min_max_m": [
+    1.335547287345052,
+    17.0710029469783
+  ],
+  "split_counts": {
+    "train": 10676,
+    "validation": 2669,
+    "test": 3336,
+    "outside_stride5": 66722
+  },
+  "split_by_file": {
+    "2": [
+      2393,
+      598,
+      730
+    ],
+    "3": [
+      2886,
+      722,
+      920
+    ],
+    "4": [
+      5397,
+      1349,
+      1686
+    ]
+  },
+  "geometry_sha256": "48cee27bd6629ab96c689f3e6847fd62dad763ef15d723248b86112940859f00",
+  "numpy": "2.2.6"
+}

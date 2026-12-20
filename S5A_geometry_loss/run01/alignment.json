@@ -1,0 +1,47 @@
+{
+  "stride5_records": 16681,
+  "aligned_by": "exact timestamp, file and zero-based raw index",
+  "split_counts": [
+    10676,
+    2669,
+    3336
+  ],
+  "horizontal_thresholds": [
+    0.9,
+    0.8,
+    10
+  ],
+  "vertical_thresholds": {
+    "v_mean_r_sub": 0.9,
+    "v_r_pair": 0.9,
+    "v_snr": 10
+  },
+  "complex_feature_probes": [
+    {
+      "file": "cf02",
+      "stride5_index": 0,
+      "relative_complex_tap_error": 1.4440863726952884e-05
+    },
+    {
+      "file": "cf03",
+      "stride5_index": 3721,
+      "relative_complex_tap_error": 4.316034713881402e-06
+    },
+    {
+      "file": "cf04",
+      "stride5_index": 8249,
+      "relative_complex_tap_error": 2.948647500435083e-05
+    }
+  ],
+  "legacy_rotation": [
+    [
+      0.9781476007338057,
+      -0.20791169081775931
+    ],
+    [
+      0.20791169081775931,
+      0.9781476007338057
+    ]
+  ],
+  "preprocessing_sha256": "4fc07ba5df71cb66dacf71f4fbfcecab49b7d5f779e46c1027c0c0f333d36791"
+}

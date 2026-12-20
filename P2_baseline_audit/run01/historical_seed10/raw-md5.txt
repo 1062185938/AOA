@@ -1,0 +1,7 @@
+916e6a8a7358fdf8e17e50e9e923d1da  dichasus-cf02.tfrecords
+fc78ef39b0626071b1740c325536ac6e  dichasus-cf03.tfrecords
+834ba2b6dbb1bae5c60f4bb7d1fd3a2a  dichasus-cf04.tfrecords
+6dbfe1a5f81e7db4742d7455ebecee37  spec.json
+731bc297978954709fb8d23cdfc857b1  reftx-offsets-dichasus-cf02.json
+b83a7344b1da1325c913049542ed127a  reftx-offsets-dichasus-cf03.json
+ed7cf1b8a4e756303cf45f1d2d5d7adf  reftx-offsets-dichasus-cf04.json

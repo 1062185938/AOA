@@ -1,0 +1,6 @@
+# 超过 GitHub 大小限制的实验压缩包
+/S5B_joint_training/artifacts/DICHASUS_AoA_S5B_full.tar.gz
+
+# Python 缓存
+__pycache__/
+*.pyc

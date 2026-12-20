@@ -1,0 +1,88 @@
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+scan precomputed original sampler for 1 seeds in 2.8s
+scan B1-none-Q0-h0-v0 1 seeds in 6.2s
+scan P2-none-Q0-h0-v0 1 seeds in 7.3s
+scan B1-cos-Q0-h0.01-v0 1 seeds in 6.7s
+scan B1-cos-Q0-h0.1-v0 1 seeds in 6.7s
+scan B1-cos-Q0-h0.5-v0 1 seeds in 6.7s
+scan B1-cos-Q0-h1-v0 1 seeds in 6.7s
+scan B1-cos-Q0-h2-v0 1 seeds in 6.7s
+scan B1-cos-Q0-h5-v0 1 seeds in 6.7s
+scan B1-cos-Q0-h10-v0 1 seeds in 6.7s
+scan B1-cos-Q1-h0.01-v0 1 seeds in 6.7s
+scan B1-cos-Q1-h0.1-v0 1 seeds in 6.7s
+scan B1-cos-Q1-h0.5-v0 1 seeds in 6.7s
+scan B1-cos-Q1-h1-v0 1 seeds in 6.8s
+scan B1-cos-Q1-h2-v0 1 seeds in 6.7s
+scan B1-cos-Q1-h5-v0 1 seeds in 6.7s
+scan B1-cos-Q1-h10-v0 1 seeds in 6.7s
+scan B1-phase-Q1-h0.01-v0 1 seeds in 6.8s
+scan B1-phase-Q1-h0.1-v0 1 seeds in 6.8s
+scan B1-phase-Q1-h0.5-v0 1 seeds in 6.8s
+scan B1-phase-Q1-h1-v0 1 seeds in 6.8s
+scan B1-phase-Q1-h2-v0 1 seeds in 6.8s
+scan B1-phase-Q1-h5-v0 1 seeds in 6.8s
+scan B1-phase-Q1-h10-v0 1 seeds in 6.8s
+scan P2-phase-Q0-h0.01-v0 1 seeds in 8.1s
+scan P2-phase-Q0-h0.1-v0 1 seeds in 8.1s
+scan P2-phase-Q0-h0.5-v0 1 seeds in 8.0s
+scan P2-phase-Q0-h1-v0 1 seeds in 8.1s
+scan P2-phase-Q0-h2-v0 1 seeds in 8.1s
+scan P2-phase-Q0-h5-v0 1 seeds in 8.0s
+scan P2-phase-Q0-h10-v0 1 seeds in 8.0s
+scan P2-phase-Q1-h0.01-v0 1 seeds in 8.1s
+scan P2-phase-Q1-h0.1-v0 1 seeds in 8.1s
+scan P2-phase-Q1-h0.5-v0 1 seeds in 8.1s
+scan P2-phase-Q1-h1-v0 1 seeds in 8.1s
+scan P2-phase-Q1-h2-v0 1 seeds in 8.1s
+scan P2-phase-Q1-h5-v0 1 seeds in 8.0s
+scan P2-phase-Q1-h10-v0 1 seeds in 8.1s
+scan B1-cos-Q1-h5-v0.5 1 seeds in 6.7s
+scan B1-cos-Q1-h5-v2.5 1 seeds in 6.7s
+scan B1-cos-Q1-h5-v5 1 seeds in 6.8s
+scan B1-cos-Q1-h5-v10 1 seeds in 6.8s
+scan B1-phase-Q1-h1-v0.1 1 seeds in 6.8s
+scan B1-phase-Q1-h1-v0.5 1 seeds in 6.8s
+scan B1-phase-Q1-h1-v1 1 seeds in 6.8s
+scan B1-phase-Q1-h1-v2 1 seeds in 6.8s
+scan B1-cos-Q1-h2-v0.2 1 seeds in 6.8s
+scan B1-cos-Q1-h2-v1 1 seeds in 6.8s
+scan B1-cos-Q1-h2-v2 1 seeds in 6.8s
+scan B1-cos-Q1-h2-v4 1 seeds in 6.8s
+scan B1-phase-Q1-h0.5-v0.05 1 seeds in 6.8s
+scan B1-phase-Q1-h0.5-v0.25 1 seeds in 6.8s
+scan B1-phase-Q1-h0.5-v0.5 1 seeds in 6.8s
+scan B1-phase-Q1-h0.5-v1 1 seeds in 6.8s
+scan B1-cos-Q2-h5-v0 1 seeds in 6.8s
+scan B1-cos-Q3-h5-v0 1 seeds in 6.8s
+scan B1-cos-Q4-h5-v0 1 seeds in 6.8s
+scan B1-cos-Q5-h5-v0 1 seeds in 6.8s
+Locked 21 method labels from validation. Best validation MDE: D5
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+formal precomputed original sampler for 10 seeds in 34.5s
+formal B1-none-Q0-h0-v0 10 seeds in 31.9s
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/evaluate_s5b.py", line 224, in <module>
+    main()
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/evaluate_s5b.py", line 192, in main
+    result=ev.result(path,restriction)
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/evaluate_s5b.py", line 94, in result
+    world=xy@self.rotation.T
+ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 2 is different from 3)
+formal P2-none-Q0-h0-v0 10 seeds in 33.7s
+formal B1-cos-Q0-h1-v0 10 seeds in 32.8s
+formal B1-cos-Q1-h5-v0 10 seeds in 32.8s
+formal B1-phase-Q1-h1-v0 10 seeds in 32.9s
+formal P2-phase-Q1-h2-v0 10 seeds in 34.8s
+formal B1-cos-Q1-h5-v0.5 10 seeds in 32.9s
+formal B1-phase-Q1-h1-v0.1 10 seeds in 33.0s
+formal B1-cos-Q1-h2-v0 10 seeds in 32.9s
+formal B1-phase-Q1-h0.5-v0 10 seeds in 32.9s
+formal P2-phase-Q1-h5-v0 10 seeds in 34.8s
+formal B1-cos-Q1-h2-v1 10 seeds in 32.9s
+formal B1-phase-Q1-h0.5-v0.05 10 seeds in 32.9s
+formal B1-cos-Q0-h5-v0 10 seeds in 32.9s
+formal B1-cos-Q2-h5-v0 10 seeds in 32.9s
+formal B1-cos-Q3-h5-v0 10 seeds in 32.9s
+formal B1-cos-Q4-h5-v0 10 seeds in 32.9s
+formal B1-cos-Q5-h5-v0 10 seeds in 32.9s

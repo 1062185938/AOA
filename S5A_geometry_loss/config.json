@@ -1,0 +1,21 @@
+{
+  "s1_dir": "../S1_raw_geometry",
+  "s3_path": "../S3_geometry_phase/run01/s3_observations.npz",
+  "s4_dir": "../S4_classical_aoa/run01",
+  "raw_dir": "/mnt/sda2/mydata/CSI_data",
+  "stride5_dir": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5",
+  "preprocessing_source": "../../ChannelCharting_RealWorld/preprocess_dichasus.py",
+  "height_m": 0.94,
+  "height_sensitivity_m": [0.84, 1.04],
+  "beta": 1.0,
+  "grid_ap_padding_m": 3,
+  "grid_step_m": 0.1,
+  "fine_step_m": 0.04,
+  "low_loss_delta": 0.01,
+  "truth_neighborhood_m": 0.25,
+  "ambiguity_radius_m": 2.0,
+  "horizontal_gate": [0.9, 0.8, 10],
+  "prepare_batch_size": 64,
+  "grid_batch_size": 96,
+  "epsilon": 1e-8
+}

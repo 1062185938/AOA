@@ -1,0 +1,11 @@
+{
+  "train_rows": 13345,
+  "legacy_power_vs_s5b_max_abs_db": 0.0,
+  "eligible_ap_bit_mismatches": 0,
+  "directed_pair_bit_mismatches": 0,
+  "original_source_pair_diagnostic_identical": true,
+  "strongest_box_eligibility_mismatches": 0,
+  "strongest_box_id_mismatches": 0,
+  "max_power_if_network_normalized_db": -0.08099415898323059,
+  "normalized_AP_observations_over_15_db": 0
+}

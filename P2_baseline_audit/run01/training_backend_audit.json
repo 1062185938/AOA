@@ -1,0 +1,12 @@
+{
+  "historical": "original utils/nn_models.py: dynamic FCNet nn.Linear + Adam normal eager StepLR",
+  "s5b": "PackedFit.train: zero padded fixed-width per-seed baddbmm + capture-ready Adam and scalar device LR",
+  "adam_runtime_class_file": "/home/dianci/miniconda3/envs/radioml_amc_clean/lib/python3.10/site-packages/torch/optim/adam.py",
+  "adam_runtime_signature": "(params: Union[Iterable[torch.Tensor], Iterable[Dict[str, Any]]], lr: Union[float, torch.Tensor] = 0.001, betas: Tuple[float, float] = (0.9, 0.999), eps: float = 1e-08, weight_decay: float = 0, amsgrad: bool = False, *, foreach: Optional[bool] = None, maximize: bool = False, capturable: bool = False, differentiable: bool = False, fused: Optional[bool] = None)",
+  "current_torch": "2.5.1+cu124",
+  "checkpoint_optimizer_state_archived": false,
+  "historical_component_or_gradient_trace_archived": false,
+  "original_biases": "PyTorch Linear default; hidden weights He initialization; output weights Xavier",
+  "current_matmul_precision": "highest",
+  "current_cuda_allow_tf32": false
+}

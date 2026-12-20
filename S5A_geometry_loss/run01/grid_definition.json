@@ -1,0 +1,43 @@
+{
+  "grid_bounds_m": [
+    [
+      -16.0,
+      6.0
+    ],
+    [
+      -19.0,
+      -1.0
+    ]
+  ],
+  "grid_shape": [
+    180,
+    220
+  ],
+  "grid_cells": 39600,
+  "grid_step_m": 0.1,
+  "construction": "floor/ceil of S1 AP envelope plus fixed 3 m each side in Cartesian axes",
+  "examples": [
+    [
+      "one_horizontal",
+      40
+    ],
+    [
+      "multiple_horizontal",
+      9
+    ],
+    [
+      "dual_axis",
+      189
+    ],
+    [
+      "only_vertical",
+      99
+    ],
+    [
+      "endfire_flag",
+      4921
+    ]
+  ],
+  "outside_grid_truth_for_evaluation": 0,
+  "full_frequency_equivalence_checked": true
+}

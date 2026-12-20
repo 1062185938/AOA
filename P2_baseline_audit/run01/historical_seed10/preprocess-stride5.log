@@ -1,0 +1,16 @@
+Started 2026-12-09T12:28:59+08:00
+Staging /mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/.stride5.KDgpNHGw
+Preprocessing /mnt/sda2/mydata/CSI_data with stride 5.
+Global STO compensation: True.
+(16681, 32, 13)
+(16681,)
+(16681, 3)
+(4, 3)
+0
+Saved 16681 samples to /mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/.stride5.KDgpNHGw.
+Time 149.72 s, peak RSS 736128 KiB
+Validated arrays: {'H': ((16681, 32, 13), 'complex64'), 'timestamps': (16681,), 'UE_pos': (16681, 3), 'AP_pos': (4, 3), 'boxes': (4, 2, 2)}
+Timestamp range: 25106.904 to 30306.504 seconds
+Storage: 53.39 MiB
+Finished 2026-12-09T12:31:29+08:00
+Verified output /mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5

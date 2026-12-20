@@ -1,0 +1,4 @@
+method,coherence_threshold,pilot_samples,n_with_at_least_1_aps,n_with_at_least_2_aps,n_with_at_least_3_aps,n_with_at_least_4_aps,n_best_ap_with_valid_error,best_ap_mae_deg,best_ap_p95_deg
+raw_cfr,0.8,2067,0,0,0,0,0,,
+reftx_cfr,0.8,2067,1524,692,147,15,1524,3.3804295577245664,9.152034351684438
+reftx_peak_tap,0.8,2067,1951,1586,864,196,1951,5.375609104379736,21.22976230160664

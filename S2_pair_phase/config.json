@@ -1,0 +1,15 @@
+{
+  "s1_dir": "../S1_raw_geometry",
+  "raw_dir": "/mnt/sda2/mydata/CSI_data",
+  "file_ids": ["cf02", "cf03", "cf04"],
+  "batch_size": 64,
+  "signed_frequency_ranges_inclusive": [[-64, -1], [1, 64]],
+  "distance_edges_m": [0.0, 0.1, 0.25, 0.5, 1.0],
+  "revisit_min_gap_s": 5.0,
+  "tree_query_chunk": 128,
+  "spatial_plot_thin_step": 9,
+  "time_plot_file": "cf02",
+  "time_plot_start_after_file_s": 300.0,
+  "time_plot_duration_s": 35.0,
+  "time_stability_max_gap_s": 0.1
+}

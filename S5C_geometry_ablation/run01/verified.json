@@ -1,0 +1,9 @@
+{
+  "new_checkpoints": 30,
+  "archived_comparisons": 70,
+  "pair_rows": 70,
+  "split_order_exact": true,
+  "first_batch_parity": true,
+  "raw_output_verified_except_archived_B2": true,
+  "metrics_rows": 100
+}

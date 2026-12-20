@@ -1,0 +1,12 @@
+{
+  "DICHASUS_AoA_S5B_summary.zip": {
+    "bytes": 6452767,
+    "entries": 53,
+    "sha256": "680cc9b2033e572b2926e3665ef23d99015162c239acc785a9d5b23b43975479"
+  },
+  "DICHASUS_AoA_S5B_full.tar.gz": {
+    "bytes": 476531360,
+    "entries": 1675,
+    "sha256": "52e011625550cce4fe9f992b3f7b6a6cf1c754aa33a88316385db1204bdefabe"
+  }
+}

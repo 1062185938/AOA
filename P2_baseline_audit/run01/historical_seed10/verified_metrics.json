@@ -1,0 +1,39 @@
+{
+  "seed": 10,
+  "split_seed": 10,
+  "device": "cuda:0",
+  "data_dir": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5",
+  "learning_type": "Triplet",
+  "affine_aligned": false,
+  "lambda_b": 1,
+  "lambda_box": 1,
+  "total_samples": 16681,
+  "train_samples": 13345,
+  "test_samples": 3336,
+  "epochs": 100,
+  "batch_size": 100,
+  "learning_rate": 0.001,
+  "triplet_time_window": 5,
+  "triplet_margin": 0.5,
+  "final_train_loss": 0.0522058941423893,
+  "metrics": {
+    "TW": 0.9600201880189271,
+    "CT": 0.9790028773805057,
+    "KS": 0.22163887321949005,
+    "RD": 0.8229238314554105,
+    "mean_m": 1.3785877227783203,
+    "median_m": 1.0459022521972656,
+    "p95_m": 3.933436393737793,
+    "max_m": 7.180135726928711
+  },
+  "epoch_Lt_on": 0,
+  "paper_table_iv": {
+    "TW": 0.972,
+    "CT": 0.98,
+    "KS": 0.192,
+    "RD": 0.799,
+    "mean_m": 1.33,
+    "p95_m": 3.05
+  },
+  "evaluation_dir": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/evaluation/p2-stride5-seed10-lambda_b1-lambda_box1-powtype0-Pthresh15-Mp3-Tc5-Mt0.5-1tperanch-bs100-lr0.001-100epochs-hidden416-schpar25"
+}

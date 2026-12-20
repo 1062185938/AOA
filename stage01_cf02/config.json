@@ -1,0 +1,13 @@
+{
+  "stage": 1,
+  "file_id": "cf02",
+  "raw_dir": "/mnt/sda2/mydata/CSI_data",
+  "raw_index_step": 9,
+  "raw_index_offset": 0,
+  "subcarrier_slice_shifted": [448, 576],
+  "tap_slice_shifted": [507, 520],
+  "coherence_threshold": 0.8,
+  "stride5_timestamps": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/timestamps.npy",
+  "b1_test_chart": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/b1-rev2-20261209-122859-OMBSvq/stride5/seed10/evaluation/*/test_chart.npz",
+  "p2_test_chart": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/evaluation/*/test_chart.npz"
+}

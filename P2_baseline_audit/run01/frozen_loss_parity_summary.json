@@ -1,0 +1,24 @@
+{
+  "original_and_packed_losses_executed": true,
+  "original_gpu_forward": "triplet_pass / FCNet",
+  "packed_forward_from_ast": "PackedFit.train.forward",
+  "gradient_computation": "autograd.grad only, no optimizer",
+  "matched_batches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    134
+  ],
+  "max_absolute_loss_difference": 2.384185791015625e-07,
+  "max_parameter_gradient_delta_l2": 1.3020156757193035e-06,
+  "max_parameter_gradient_delta_relative": 9.898660937324166e-05,
+  "max_initial_loss_delta_to_s5b_archive": 2.4297790535143804e-07,
+  "max_initial_grad_norm_delta_to_s5b_archive": 1.394348144501123e-06,
+  "original_first_batch_total": 2.8383162021636963,
+  "packed_first_batch_total": 2.838315963745117,
+  "recorded_s5b_seed10_first_batch_total": 2.838316
+}

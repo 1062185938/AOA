@@ -1,0 +1,15 @@
+{
+  "saved_checkpoints_verified": 11,
+  "prediction_coordinates_bitwise_reproduced": true,
+  "formal_seed_count": 10,
+  "mirror_count": 9,
+  "sampler_hashes_matched": 10,
+  "raw_csi_probes": 9,
+  "data_files_and_losses_audited": true,
+  "figures": 7,
+  "report_links_verified": 42,
+  "training_updates_performed": 0,
+  "archive_files": 53,
+  "archive_bytes": 7990630,
+  "sha256": "927c31732b33c12980b06868a63facc6b82696bebf3682ffdb52d2320d75cac7"
+}

@@ -1,0 +1,8 @@
+{
+  "s5b": "../S5B_joint_training",
+  "s5c": "../S5C_geometry_ablation",
+  "audit_manifest": "../P2_baseline_audit/run01/input_manifest.json",
+  "out": "run01",
+  "seeds": [10, 11, 12],
+  "weights": {"D7-a": 0.01, "D7-b": 0.05, "D7-c": 0.1, "D7-d": 0.3}
+}

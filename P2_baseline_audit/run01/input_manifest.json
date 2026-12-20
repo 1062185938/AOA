@@ -1,0 +1,233 @@
+{
+  "legacy_base_commit": "f48c1deedac386af5c1e956b8a531be9e0f37ba1",
+  "historical_files": {
+    "main": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/source/main_p2.py",
+      "sha256": "5e71461120c5548b8b1334248535e9b499162b00fff801cc225f477c32bf5993",
+      "bytes": 15311,
+      "mtime_epoch": 1796808504.9768295
+    },
+    "config_generator": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/run.py",
+      "sha256": "22579bccb9d2d1f1b84f27dd1599fe6172be06a66854c06613b04a536a6db18e",
+      "bytes": 4015,
+      "mtime_epoch": 1796808466.253003
+    },
+    "train_log": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/train.log",
+      "sha256": "f2f516b2d341aa40e47f6af2f7e84302edefff182200303815efc2a2079c38f5",
+      "bytes": 6913,
+      "mtime_epoch": 1796808557.3759537
+    },
+    "parameter_pickle": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/training_testing_params/p2-stride5-seed10-lambda_b1-lambda_box1-powtype0-Pthresh15-Mp3-Tc5-Mt0.5-1tperanch-bs100-lr0.001-100epochs-hidden416-schpar25.pckl",
+      "sha256": "0908cc1ad42df35068946606d97f599d1ac8b78d03b81555d4b41735a453512f",
+      "bytes": 749257,
+      "mtime_epoch": 1796808555.7449186
+    },
+    "test_prediction": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/evaluation/p2-stride5-seed10-lambda_b1-lambda_box1-powtype0-Pthresh15-Mp3-Tc5-Mt0.5-1tperanch-bs100-lr0.001-100epochs-hidden416-schpar25/test_chart.npz",
+      "sha256": "c30246e926d7f9d3dd90ef01c839ba427f853dbf1122208efba9af46f6964abe",
+      "bytes": 87303,
+      "mtime_epoch": 1796808557.3759537
+    },
+    "weights": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/p2/network_params/p2-stride5-seed10-lambda_b1-lambda_box1-powtype0-Pthresh15-Mp3-Tc5-Mt0.5-1tperanch-bs100-lr0.001-100epochs-hidden416-schpar25.pth",
+      "sha256": "9969996a32111808fe5db066a9372f3e0f635fed04c4621ca230fb54e0f9457f",
+      "bytes": 1163090,
+      "mtime_epoch": 1796808555.7439187
+    }
+  },
+  "original_utils": {
+    "cc_helpers.py": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/source/utils/cc_helpers.py",
+      "sha256": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e",
+      "bytes": 7457,
+      "mtime_epoch": 1796808466.2510028
+    },
+    "loss_helpers.py": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/source/utils/loss_helpers.py",
+      "sha256": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380",
+      "bytes": 10057,
+      "mtime_epoch": 1796808466.2510028
+    },
+    "nn_models.py": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/source/utils/nn_models.py",
+      "sha256": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e",
+      "bytes": 24729,
+      "mtime_epoch": 1796808466.2510028
+    },
+    "parameter.py": {
+      "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV/source/utils/parameter.py",
+      "sha256": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c",
+      "bytes": 7430,
+      "mtime_epoch": 1796808466.2510028
+    }
+  },
+  "s5b_legacy_utils": {
+    "cc_helpers.py": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/legacy/utils/cc_helpers.py",
+      "sha256": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e",
+      "bytes": 7457,
+      "mtime_epoch": 1797691731.4211006
+    },
+    "loss_helpers.py": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/legacy/utils/loss_helpers.py",
+      "sha256": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380",
+      "bytes": 10057,
+      "mtime_epoch": 1797691731.4211006
+    },
+    "nn_models.py": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/legacy/utils/nn_models.py",
+      "sha256": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e",
+      "bytes": 24729,
+      "mtime_epoch": 1797691731.4211006
+    },
+    "parameter.py": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/legacy/utils/parameter.py",
+      "sha256": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c",
+      "bytes": 7430,
+      "mtime_epoch": 1797691731.4211006
+    }
+  },
+  "s5b_sources": {
+    "packed_training.py": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/packed_training.py",
+      "sha256": "55a00f9f0fc0b5f7020cd0360e77ac9bd875d22952b338c50caf4515cc2f1de3",
+      "bytes": 10694,
+      "mtime_epoch": 1797691992.2520022
+    },
+    "train_s5b.py": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/train_s5b.py",
+      "sha256": "d0b70a2e66eff563b42c95e4d31aebe60ddd90adaa5292dbc1d91f246979991d",
+      "bytes": 16756,
+      "mtime_epoch": 1797692742.4768698
+    },
+    "run_s5b.py": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/run_s5b.py",
+      "sha256": "8855b94d69f92f3c8fdd5a1937d5354b55d602a1faa3c69384084365c7fc295a",
+      "bytes": 7573,
+      "mtime_epoch": 1797692129.8883307
+    },
+    "config.json": {
+      "path": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5B_joint_training/config.json",
+      "sha256": "7b81f59c08441dca3bc52b3140e129c70677cda1a24b519dc3e6e6cd0e968e07",
+      "bytes": 1231,
+      "mtime_epoch": 1797692129.469329
+    }
+  },
+  "preprocessing_source": {
+    "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/preprocess_dichasus.py",
+    "sha256": "4fc07ba5df71cb66dacf71f4fbfcecab49b7d5f779e46c1027c0c0f333d36791",
+    "bytes": 8023,
+    "mtime_epoch": 1796790495.9414039
+  },
+  "preprocessing_invocation": {
+    "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/b1-rev2-20261209-122859-OMBSvq/preprocess_stride.sh",
+    "sha256": "67bb9097277dbc674f3e260879ce645456452f92c5859ba8f62e63f3a94e03db",
+    "bytes": 2054,
+    "mtime_epoch": 1796790539.4931815
+  },
+  "original_preprocessing_log": {
+    "path": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld/results/b1-rev2-20261209-122859-OMBSvq/preprocess-stride5.log",
+    "sha256": "6aa98d7d0313e6f04bfeb1c941be83dcf35589880219ce208100a9d11314e0eb",
+    "bytes": 750,
+    "mtime_epoch": 1796790689.3195217
+  },
+  "raw_size_mtimes": {
+    "dichasus-cf02.tfrecords": {
+      "bytes": 4885294444,
+      "mtime_epoch": 1796708456.6579814
+    },
+    "dichasus-cf03.tfrecords": {
+      "bytes": 5946549946,
+      "mtime_epoch": 1796714959.9583023
+    },
+    "dichasus-cf04.tfrecords": {
+      "bytes": 11071618276,
+      "mtime_epoch": 1796724108.004323
+    }
+  },
+  "data_files": {
+    "H.npy": {
+      "path": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/H.npy",
+      "sha256": "0c3e7e60d5732e86b349e060ec5a3fd844280a4f0f7a0bbc64890ee208760cf1",
+      "bytes": 55514496,
+      "mtime_epoch": 1796790688.9915836,
+      "shape": [
+        16681,
+        32,
+        13
+      ],
+      "dtype": "complex64"
+    },
+    "timestamps.npy": {
+      "path": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/timestamps.npy",
+      "sha256": "d5291cf00fefa729b2e7b41214f0d5736f0ca8231d5b09dc2cd7661e9fbb8198",
+      "bytes": 66852,
+      "mtime_epoch": 1796790688.9921963,
+      "shape": [
+        16681
+      ],
+      "dtype": "float32"
+    },
+    "UE_pos.npy": {
+      "path": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/UE_pos.npy",
+      "sha256": "d8d1c1833d0ff14822eb61f6a2464fa5ec5f81ab5dea85a50b590be26d35170e",
+      "bytes": 400472,
+      "mtime_epoch": 1796790688.8234317,
+      "shape": [
+        16681,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "AP_pos.npy": {
+      "path": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/AP_pos.npy",
+      "sha256": "cd1301f39e76b932be8cf694b449e4f1561235ac682f558c0821307147324411",
+      "bytes": 224,
+      "mtime_epoch": 1796790688.8547297,
+      "shape": [
+        4,
+        3
+      ],
+      "dtype": "float64"
+    },
+    "bounding_boxes_APs.npy": {
+      "path": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5/bounding_boxes_APs.npy",
+      "sha256": "a60294ff5a534e8dce5510eff28859472fe97c91fd6dcda750771366af1c0cee",
+      "bytes": 256,
+      "mtime_epoch": 1796790688.9924555,
+      "shape": [
+        4,
+        2,
+        2
+      ],
+      "dtype": "float32"
+    }
+  },
+  "prediction_device": "cuda:0",
+  "torch_version": "2.5.1+cu124",
+  "train_indices_sha256": "1835b70bc7cca6be5aa95c1fe33439f9d4af38b84c0040df2948183e8244b636",
+  "test_indices_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa",
+  "test_indices_same_order": true,
+  "train_indices_same_order": true,
+  "timestamps_equal": true,
+  "features_exact_equal": true,
+  "copy_utils_exact_equal": true,
+  "snapshot": [
+    10
+  ],
+  "formal_seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ]
+}

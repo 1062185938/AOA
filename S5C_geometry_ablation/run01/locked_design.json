@@ -1,0 +1,118 @@
+{
+  "s5b_config": {
+    "data_dir": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5",
+    "s5a_dir": "../S5A_geometry_loss",
+    "legacy_dir": "../../ChannelCharting_RealWorld",
+    "output_dir": "run01",
+    "backend": "packed",
+    "split_seed": 10,
+    "scan_seed": 10,
+    "formal_seeds": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "epochs": 100,
+    "batch_size": 100,
+    "lr": 0.001,
+    "step_lr_period": 25,
+    "tc_s": 5,
+    "triplet_margin": 0.5,
+    "p2": {
+      "lambda_b": 1,
+      "lambda_box": 1,
+      "power_min_db": 15,
+      "margin_db": 3,
+      "bilateration_margin": 0.5
+    },
+    "height_m": 0.94,
+    "lambda_grid": [
+      0.01,
+      0.1,
+      0.5,
+      1,
+      2,
+      5,
+      10
+    ],
+    "beta_grid": [
+      0.1,
+      0.5,
+      1,
+      2
+    ],
+    "q5": {
+      "r_sub_center": 0.9,
+      "r_sub_scale": 0.05,
+      "r_pair_center": 0.8,
+      "r_pair_scale": 0.08,
+      "snr_center_db": 10,
+      "snr_scale_db": 5
+    },
+    "ref_count_b2": 10,
+    "selection": {
+      "with_coordinates": "val_mde_m",
+      "csi_only": "val_triplet / baseline_val_triplet + val_phase_h_2ap / baseline_val_phase_h_2ap",
+      "ties": "Prefer lower lambda_h, then lower lambda_v, then lexical configuration name",
+      "quality_ablation_base": "D2",
+      "d6_candidates": [
+        "horizontal_phase_Q0",
+        "horizontal_phase_Q1"
+      ]
+    },
+    "collapse_long_sd_m": 0.25,
+    "collapse_short_ratio": 0.01
+  },
+  "d2": {
+    "base": "B1",
+    "direction": "cos",
+    "quality": "Q1",
+    "lambda_h": 5,
+    "lambda_v": 0.0
+  },
+  "groups": {
+    "D7": [
+      1,
+      0
+    ],
+    "D8": [
+      0,
+      1
+    ],
+    "D9": [
+      1,
+      1
+    ]
+  },
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "train_n": 13345,
+  "test_n": 3336,
+  "split_arrays_exact": true,
+  "optimizer_backend": "S5B PackedFit, cosine logs attached outside graph",
+  "test_used_for_weight_selection": false,
+  "source_sha256": {
+    "packed_training.py": "55a00f9f0fc0b5f7020cd0360e77ac9bd875d22952b338c50caf4515cc2f1de3",
+    "train_s5b.py": "d0b70a2e66eff563b42c95e4d31aebe60ddd90adaa5292dbc1d91f246979991d",
+    "direction.py": "be918f317d205ae12570a72aa71cef5713d26e4e1dbad3a1ff0b14e109d1ce94",
+    "config.json": "7b81f59c08441dca3bc52b3140e129c70677cda1a24b519dc3e6e6cd0e968e07"
+  },
+  "direction_observations_sha256": "e322135b9a705a8bdb91d2147703be629debf242a8a5a7c8b8f7381aba6e8925"
+}

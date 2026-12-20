@@ -1,0 +1,11 @@
+{
+  "legacy_repo": "../../ChannelCharting_RealWorld",
+  "historical_run": "../../ChannelCharting_RealWorld/results/p1p2-stride5-20261209-172746-GVwjcV",
+  "preprocessing_run": "../../ChannelCharting_RealWorld/results/b1-rev2-20261209-122859-OMBSvq",
+  "s5b_dir": "../S5B_joint_training",
+  "s5a_dir": "../S5A_geometry_loss",
+  "raw_data_dir": "/mnt/sda2/mydata/CSI_data",
+  "output_dir": "run01",
+  "probes_per_capture": 3,
+  "loss_probe_batches": 8
+}

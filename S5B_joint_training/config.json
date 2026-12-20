@@ -1,0 +1,31 @@
+{
+  "data_dir": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5",
+  "s5a_dir": "../S5A_geometry_loss",
+  "legacy_dir": "../../ChannelCharting_RealWorld",
+  "output_dir": "run01",
+  "backend": "packed",
+  "split_seed": 10,
+  "scan_seed": 10,
+  "formal_seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "epochs": 100,
+  "batch_size": 100,
+  "lr": 0.001,
+  "step_lr_period": 25,
+  "tc_s": 5,
+  "triplet_margin": 0.5,
+  "p2": {"lambda_b": 1, "lambda_box": 1, "power_min_db": 15, "margin_db": 3, "bilateration_margin": 0.5},
+  "height_m": 0.94,
+  "lambda_grid": [0.01, 0.1, 0.5, 1, 2, 5, 10],
+  "beta_grid": [0.1, 0.5, 1, 2],
+  "q5": {"r_sub_center": 0.90, "r_sub_scale": 0.05, "r_pair_center": 0.80, "r_pair_scale": 0.08, "snr_center_db": 10, "snr_scale_db": 5},
+  "ref_count_b2": 10,
+  "selection": {
+    "with_coordinates": "val_mde_m",
+    "csi_only": "val_triplet / baseline_val_triplet + val_phase_h_2ap / baseline_val_phase_h_2ap",
+    "ties": "Prefer lower lambda_h, then lower lambda_v, then lexical configuration name",
+    "quality_ablation_base": "D2",
+    "d6_candidates": ["horizontal_phase_Q0", "horizontal_phase_Q1"]
+  },
+  "collapse_long_sd_m": 0.25,
+  "collapse_short_ratio": 0.01
+}

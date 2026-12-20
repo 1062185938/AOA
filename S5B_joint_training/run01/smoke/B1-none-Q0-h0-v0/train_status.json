@@ -1,0 +1,26 @@
+{
+  "base": "B1",
+  "direction": "none",
+  "quality": "Q0",
+  "lambda_h": 0.0,
+  "lambda_v": 0.0,
+  "seed": 10,
+  "stage": "scan",
+  "epochs_completed": 1,
+  "steps": 107,
+  "nonfinite": false,
+  "seconds": 0.461,
+  "b2_reference_indices": [
+    14463,
+    7306,
+    211,
+    11673,
+    13174,
+    868,
+    14726,
+    5429,
+    35,
+    13212
+  ],
+  "epoch1_triplets_sha256": "70da45c47752b0a54a86b48b6ef78a699e5cdbab77d60d241f9d3798669254de"
+}

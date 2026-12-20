@@ -1,0 +1,7 @@
+{
+  "raw_dir": "/mnt/sda2/mydata/CSI_data",
+  "files": ["cf02", "cf03", "cf04"],
+  "batch_size": 64,
+  "stride5_dir": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5",
+  "reproduction_dir": "/home/dianci/projects/channel_charting/ChannelCharting_RealWorld"
+}

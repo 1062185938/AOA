@@ -1,0 +1,21 @@
+{
+  "verified_models": 180,
+  "test_metrics_rows": 210,
+  "test_seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "same_training_triplet_hash_per_seed": true,
+  "validation_selection_replayed": true,
+  "direct_xy_equality_except_B2": true,
+  "report_links": 32,
+  "figures": 14
+}
