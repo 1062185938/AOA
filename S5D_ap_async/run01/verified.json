@@ -1,0 +1,19 @@
+{
+  "new_training_runs": 60,
+  "archived_runs": 30,
+  "frozen_evaluations": 90,
+  "records": 3336,
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "raw_output": true
+}

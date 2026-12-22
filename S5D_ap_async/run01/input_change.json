@@ -1,0 +1,20 @@
+{
+  "local_to_async": {
+    "mean_l1_feature_delta": 0.029615730047225952,
+    "mean_abs_power_delta_db": 0.9724488258361816,
+    "power_15db_eligibility_change": 0.07264252742641328,
+    "strongest_ap_change": 0.13134704154427193
+  },
+  "aligned_to_local": {
+    "mean_l1_feature_delta": 0.01567663624882698,
+    "mean_abs_power_delta_db": 0.40838736295700073,
+    "power_15db_eligibility_change": 0.005440321323661651,
+    "strongest_ap_change": 0.001258917331095258
+  },
+  "aligned_to_async": {
+    "mean_l1_feature_delta": 0.029860028997063637,
+    "mean_abs_power_delta_db": 1.004834771156311,
+    "power_15db_eligibility_change": 0.06983993765361789,
+    "strongest_ap_change": 0.13068760865655535
+  }
+}

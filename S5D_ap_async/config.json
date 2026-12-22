@@ -1,0 +1,11 @@
+{
+  "output": "run01",
+  "methods": ["P2", "D2", "D6"],
+  "seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "perturbation_seed": 48137,
+  "initial_sto_half_range_samples": 6.0,
+  "drift_half_range_samples": 2.0,
+  "jitter_sd_samples": 0.2,
+  "jitter_clip_samples": 0.6,
+  "batch_size": 64
+}

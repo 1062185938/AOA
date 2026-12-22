@@ -1,0 +1,11 @@
+2026-12-21 23:34:43.834493: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-21 23:34:43.869649: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-21 23:34:45.494168: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-21 23:34:46.196561: I tensorflow/core/kernels/data/tf_record_dataset_op.cc:390] TFRecordDataset `buffer_size` is unspecified, default to 262144
+2026-12-21 23:35:21.878256: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+cf02: 3,721 records in all four conditions; C3 equals Local
+2026-12-21 23:36:03.236957: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+cf03: 4,528 records in all four conditions; C3 equals Local
+cf04: 8,432 records in all four conditions; C3 equals Local
+{'records': 16681, 'by_file': {'cf02': 3721, 'cf03': 4528, 'cf04': 8432}, 'references': [6, 24, 3, 20], 'tap_window': [507, 520], 'bandwidth_hz': 50055865.92, 'c3_taps_and_directions_bitwise_equal_s5d_local': True, 'common_sto_preserves_q1_mask': True, 'common_sto_max_q_delta': {'C0_to_C1': 6.556510925292969e-07, 'C2_to_C3': 4.172325134277344e-07}, 'input_alignment_exact': True}

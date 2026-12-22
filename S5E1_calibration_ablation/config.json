@@ -1,0 +1,14 @@
+{
+  "s5d_dir": "../S5D_ap_async",
+  "s1_dir": "../S1_raw_geometry/run01",
+  "s5a_dir": "../S5A_geometry_loss",
+  "output": "run01",
+  "conditions": {
+    "C0": "Raw CSI",
+    "C1": "AP-common STO only",
+    "C2": "Intra-AP relative CPO/STO only",
+    "C3": "Both corrections (S5-D Local)"
+  },
+  "tap_window": [507, 520],
+  "ifft_zero_index": 512
+}

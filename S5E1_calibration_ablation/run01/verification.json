@@ -1,0 +1,26 @@
+{
+  "records": 16681,
+  "by_file": {
+    "cf02": 3721,
+    "cf03": 4528,
+    "cf04": 8432
+  },
+  "references": [
+    6,
+    24,
+    3,
+    20
+  ],
+  "tap_window": [
+    507,
+    520
+  ],
+  "bandwidth_hz": 50055865.92,
+  "c3_taps_and_directions_bitwise_equal_s5d_local": true,
+  "common_sto_preserves_q1_mask": true,
+  "common_sto_max_q_delta": {
+    "C0_to_C1": 6.556510925292969e-07,
+    "C2_to_C3": 4.172325134277344e-07
+  },
+  "input_alignment_exact": true
+}
