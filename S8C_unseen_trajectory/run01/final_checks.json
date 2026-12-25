@@ -1,0 +1,58 @@
+{
+  "checkpoints": 39,
+  "heldout": 7074,
+  "total": 282960,
+  "duplicate_file_index": 0,
+  "minimum_cf_time_s": 161.041015625,
+  "restored_taps": [
+    {
+      "file": 2,
+      "count": 29,
+      "global_taps": 0.0,
+      "local_taps": 0.0,
+      "q": 1.4901161193847656e-08,
+      "local_m2": 2.9802322387695312e-08,
+      "q1_changes": 0,
+      "local_gate_changes": 0
+    },
+    {
+      "file": 3,
+      "count": 29,
+      "global_taps": 0.0,
+      "local_taps": 0.0,
+      "q": 2.9802322387695312e-08,
+      "local_m2": 2.9802322387695312e-08,
+      "q1_changes": 0,
+      "local_gate_changes": 0
+    },
+    {
+      "file": 4,
+      "count": 29,
+      "global_taps": 0.0,
+      "local_taps": 0.0,
+      "q": 2.9802322387695312e-08,
+      "local_m2": 5.960464477539063e-08,
+      "q1_changes": 0,
+      "local_gate_changes": 0
+    }
+  ],
+  "classical_replay_m": 0.0,
+  "recomputed_three_sets": true,
+  "position_postprocessing": false,
+  "positions_for_calibration": false,
+  "calibration_all_equal": true,
+  "normalized_train_xy_use": "diagnostics only",
+  "nn_p95": 0.12054469071480903,
+  "minimum_ap_filter": 0,
+  "gt_missing": 0,
+  "finite_all_predictions": true,
+  "Q1_2plus": 2523,
+  "q_error_zero": 0.18428018145464256,
+  "q_duplicate_diff": 2.980232238769531e-07,
+  "median_energy_retention": 0.9518188238143921,
+  "within01m": 6514,
+  "schema": "9a1d3c1c8edb39691c2c28f1dba61c85d70fce95aa38bcfb2669c822cb450b5d",
+  "horizon_n": 20,
+  "file05_first": 0,
+  "file06_first": 3
+}

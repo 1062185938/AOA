@@ -1,0 +1,11 @@
+{
+  "s6a_dir": "../S6A_quality_diagnosis",
+  "output": "run01",
+  "residual_floor_deg": [2, 5, 10, 20, 40],
+  "r_sub_exponent": [0.5, 1, 2, 4, 8],
+  "selection_split": "validation",
+  "selection_scope": "pooled_Q1",
+  "bootstrap_block_s": 20,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 64101
+}

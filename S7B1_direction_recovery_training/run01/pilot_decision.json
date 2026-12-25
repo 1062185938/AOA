@@ -1,0 +1,17 @@
+{
+  "expand": true,
+  "focus_passed": {
+    "snr5": true,
+    "snr0": true
+  },
+  "selected_on_validation": {
+    "measured": "D2-S7A-Fixed",
+    "snr15": "D2-S7A-Fixed",
+    "snr10": "D2-S7A-Fixed",
+    "snr5": "D2-S7A-Fixed",
+    "snr0": "D2-Top50%"
+  },
+  "rule": "Both low-SNR conditions have a method improving mean MDE and mean P95, with both improved in at least two of three paired seeds.",
+  "test_used": false,
+  "pilot_training_records": 10676
+}

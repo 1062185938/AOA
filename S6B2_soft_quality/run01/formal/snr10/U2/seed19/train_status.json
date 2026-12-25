@@ -1,0 +1,27 @@
+{
+  "base": "B1",
+  "direction": "cos",
+  "quality": "U2",
+  "lambda_h": 5,
+  "lambda_v": 0.0,
+  "seed": 19,
+  "stage": "formal",
+  "epochs_completed": 100,
+  "steps": 134,
+  "nonfinite": false,
+  "seconds": 34.245,
+  "training_backend": "packed_cuda_independent_adam",
+  "b2_reference_indices": [
+    8626,
+    1874,
+    3682,
+    1487,
+    15390,
+    15159,
+    4188,
+    2865,
+    4455,
+    4888
+  ],
+  "epoch1_triplets_sha256": "ac1dc0c1b38aa7fa5d7e63d1e74fb33d2e96e5f70092a5783517de976aad5f8a"
+}

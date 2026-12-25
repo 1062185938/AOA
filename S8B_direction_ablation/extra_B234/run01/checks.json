@@ -1,0 +1,19 @@
+{
+  "methods": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "P2",
+    "Geometry-only",
+    "D2",
+    "D2-Shuffle",
+    "Classical AoA"
+  ],
+  "models": 80,
+  "records": 3336,
+  "new_models": 20,
+  "alignment": "B2 uses 10 training labels only",
+  "B3_reference_count": 30,
+  "all_finite": true
+}

@@ -1,0 +1,28 @@
+{
+  "original_metadata": 83403,
+  "old_files": [
+    2,
+    3,
+    4
+  ],
+  "new_files": [
+    5,
+    6
+  ],
+  "test_records": 7074,
+  "old_records": 16681,
+  "time_overlap": 0,
+  "legacy_taps_overlap": 0,
+  "local_taps_overlap": 0,
+  "original_test_used_for_training": false,
+  "old_file_latest": 30306.599609375,
+  "new_file_earliest": 30467.544921875,
+  "new_timestamp_duplicates": 0,
+  "archived_feature_blocks": "cf02 cf03 cf04 only",
+  "all_frozen_hashes_verified": true,
+  "weight_count": 39,
+  "raw_directory": "/mnt/sda2/mydata/CSI_data",
+  "requested_directory_exists": false,
+  "cf06_first": 3,
+  "ap_rotated": 0.0
+}

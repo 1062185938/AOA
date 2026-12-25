@@ -1,0 +1,13 @@
+{
+  "rows": 120,
+  "unique_predictions": 120,
+  "tested_methods": [
+    "D2-U2",
+    "Uniform",
+    "S7A-SNR-Ref",
+    "Top50",
+    "Adaptive",
+    "Adaptive-Floor"
+  ],
+  "test_used_for_selection": false
+}

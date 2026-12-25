@@ -1,0 +1,28 @@
+{
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "views": [
+    "measured",
+    "snr20",
+    "snr15",
+    "snr10",
+    "snr5",
+    "snr0",
+    "independent_ap"
+  ],
+  "formal_charts": 12,
+  "scores": 84,
+  "baseline_check": "Archived S7-B2 clean verified. Matched replay used if formal_final exists",
+  "selection": {
+    "weights": {
+      "C2": 0.1,
+      "C3": 0.1
+    },
+    "test_used": false,
+    "rule": "macro validation MDE then macro P95, across 7 conditions and 3 seeds per family",
+    "validation_records": 2669
+  }
+}

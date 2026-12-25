@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "C2": 0.1,
+    "C3": 0.1
+  },
+  "test_used": false,
+  "rule": "macro validation MDE then macro P95, across 7 conditions and 3 seeds per family",
+  "validation_records": 2669
+}

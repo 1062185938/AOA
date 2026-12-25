@@ -1,0 +1,18 @@
+{
+  "output": "run01",
+  "conditions": ["mixed_packet", "independent_ap"],
+  "levels": ["measured", "snr15", "snr10", "snr5", "snr0"],
+  "schedule_seed": 74821,
+  "pilot_seeds": [10, 11, 12],
+  "formal_seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "context_quantiles": [0.3333333333333333, 0.6666666666666666],
+  "retention": [0.50, 0.65],
+  "floor_quantiles": [0.25, 0.40],
+  "practical_gain_m": 0.03,
+  "practical_relative_gain": 0.05,
+  "p95_tolerance_m": 0.03,
+  "minimum_final_wins": 7,
+  "region_m": 2,
+  "region_min_records": 20,
+  "metric_workers": 3
+}

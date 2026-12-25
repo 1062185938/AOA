@@ -1,0 +1,27 @@
+{
+  "rows": 16681,
+  "exact_historical_csi_source": true,
+  "target": "S6-C M2",
+  "s6c_original_indices_match": true,
+  "s7a_angles_and_quality_match": true,
+  "calibration_pool_records": 10676,
+  "split_disjoint": true,
+  "uses_snr_only": [
+    "S7A-SNR-Ref"
+  ],
+  "waveforms_reused_from": {
+    "measured": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/H.npy",
+    "snr30": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr30_H.npy",
+    "snr20": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr20_H.npy",
+    "snr15": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr15_H.npy",
+    "snr10": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/snr10_local_H.npy",
+    "snr5": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr5_H.npy",
+    "snr0": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr0_H.npy",
+    "rep10": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/rep10_H.npy",
+    "rep5": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/rep5_H.npy"
+  },
+  "schedule_sha256": "fa2f01dd8db8e31adfe1b8ea3583104856317921596da363da77ac6a3b095200",
+  "schedule_seed": 74821,
+  "independent_ap_noise_levels": true,
+  "same_waveform_if_same_packet_ap_level": true
+}

@@ -1,0 +1,64 @@
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+Frozen masks match S6-C and S7-A on every row
+scan precomputed original sampler for 3 seeds in 8.2s
+Validation snr5/D2-U2: MDE 9.4686, P95 17.5029
+Validation snr5/D2-S7A-Fixed: MDE 0.6288, P95 1.2850
+scan B1-cos-D2-Top10%-h5-v0 3 seeds in 25.8s
+Validation snr5/D2-Top10%: MDE 0.7673, P95 1.7310
+scan B1-cos-D2-Top20%-h5-v0 3 seeds in 25.7s
+Validation snr5/D2-Top20%: MDE 0.6816, P95 1.4439
+1-cos-D2-Top20%-h5-v0 3 seeds in 26.1s
+Validation snr5/D2-Top20%: MDE 0.6816, P95 1.4439
+scan B1-cos-D2-Top30%-h5-v0 3 seeds in 26.2s
+Validation snr5/D2-Top30%: MDE 0.6594, P95 1.3550
+scan B1-cos-D2-Top50%-h5-v0 3 seeds in 19.1s
+Validation snr5/D2-Top50%: MDE 0.6404, P95 1.3008
+scan B1-cos-D2-U2-h5-v0 3 seeds in 12.7s
+Validation snr0/D2-U2: MDE 12.6315, P95 17.0246
+scan B1-cos-D2-S7A-Fixed-h5-v0 3 seeds in 12.7s
+Validation snr0/D2-S7A-Fixed: MDE 0.8379, P95 1.7127
+scan B1-cos-D2-Top10%-h5-v0 3 seeds in 12.7s
+Validation snr0/D2-Top10%: MDE 0.9673, P95 2.1111
+scan B1-cos-D2-Top20%-h5-v0 3 seeds in 12.7s
+Validation snr0/D2-Top20%: MDE 0.8876, P95 1.8668
+scan B1-cos-D2-Top30%-h5-v0 3 seeds in 12.7s
+Validation snr0/D2-Top30%: MDE 0.8580, P95 1.7862
+scan B1-cos-D2-Top50%-h5-v0 3 seeds in 12.7s
+Validation snr0/D2-Top50%: MDE 0.8301, P95 1.6923
+scan B1-cos-D2-U2-h5-v0 3 seeds in 12.7s
+Validation measured/D2-U2: MDE 0.5376, P95 1.0859
+scan B1-cos-D2-S7A-Fixed-h5-v0 3 seeds in 12.7s
+Validation measured/D2-S7A-Fixed: MDE 0.5012, P95 1.0262
+scan B1-cos-D2-Top10%-h5-v0 3 seeds in 12.7s
+Validation measured/D2-Top10%: MDE 0.5534, P95 1.1232
+scan B1-cos-D2-Top20%-h5-v0 3 seeds in 12.7s
+Validation measured/D2-Top20%: MDE 0.5358, P95 1.0868
+scan B1-cos-D2-Top30%-h5-v0 3 seeds in 12.7s
+Validation measured/D2-Top30%: MDE 0.5356, P95 1.0719
+scan B1-cos-D2-Top50%-h5-v0 3 seeds in 12.7s
+Validation measured/D2-Top50%: MDE 0.5160, P95 1.0533
+scan B1-cos-D2-U2-h5-v0 3 seeds in 12.7s
+Validation snr15/D2-U2: MDE 0.5472, P95 1.1027
+scan B1-cos-D2-S7A-Fixed-h5-v0 3 seeds in 12.7s
+Validation snr15/D2-S7A-Fixed: MDE 0.5169, P95 1.0534
+scan B1-cos-D2-Top10%-h5-v0 3 seeds in 12.7s
+Validation snr15/D2-Top10%: MDE 0.5651, P95 1.1446
+scan B1-cos-D2-Top20%-h5-v0 3 seeds in 12.7s
+Validation snr15/D2-Top20%: MDE 0.5393, P95 1.1000
+scan B1-cos-D2-Top30%-h5-v0 3 seeds in 12.7s
+Validation snr15/D2-Top30%: MDE 0.5337, P95 1.0894
+scan B1-cos-D2-Top50%-h5-v0 3 seeds in 12.7s
+Validation snr15/D2-Top50%: MDE 0.5198, P95 1.0564
+scan B1-cos-D2-U2-h5-v0 3 seeds in 12.7s
+Validation snr10/D2-U2: MDE 0.6513, P95 1.4004
+scan B1-cos-D2-S7A-Fixed-h5-v0 3 seeds in 12.7s
+Validation snr10/D2-S7A-Fixed: MDE 0.5411, P95 1.0991
+scan B1-cos-D2-Top10%-h5-v0 3 seeds in 12.7s
+Validation snr10/D2-Top10%: MDE 0.6029, P95 1.2424
+scan B1-cos-D2-Top20%-h5-v0 3 seeds in 12.7s
+Validation snr10/D2-Top20%: MDE 0.5714, P95 1.1707
+scan B1-cos-D2-Top30%-h5-v0 3 seeds in 12.7s
+Validation snr10/D2-Top30%: MDE 0.5630, P95 1.1428
+scan B1-cos-D2-Top50%-h5-v0 3 seeds in 12.7s
+Validation snr10/D2-Top50%: MDE 0.5547, P95 1.1146
+{'expand': True, 'focus_passed': {'snr5': True, 'snr0': True}, 'selected_on_validation': {'measured': 'D2-S7A-Fixed', 'snr15': 'D2-S7A-Fixed', 'snr10': 'D2-S7A-Fixed', 'snr5': 'D2-S7A-Fixed', 'snr0': 'D2-Top50%'}, 'rule': 'Both low-SNR conditions have a method improving mean MDE and mean P95, with both improved in at least two of three paired seeds.', 'test_used': False, 'pilot_training_records': 10676}

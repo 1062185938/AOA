@@ -1,0 +1,10 @@
+{
+  "output": "run01",
+  "conditions": ["measured", "snr15", "snr10", "snr5", "snr0"],
+  "focus_conditions": ["snr5", "snr0"],
+  "pilot_seeds": [10, 11, 12],
+  "formal_seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "top_fractions": [0.10, 0.20, 0.30, 0.50],
+  "min_pilot_paired_wins": 2,
+  "metric_workers": 3
+}

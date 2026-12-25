@@ -1,0 +1,2 @@
+Selected before ground truth: {'method': 'C3', 'weight': '0.1', 'MDE': '0.6082148523557753', 'P95': '1.2524061373301916', 'bias': '0.2320476332235904'} 0.45869398746368883
+Frozen weights 39

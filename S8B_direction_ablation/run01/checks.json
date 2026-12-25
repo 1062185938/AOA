@@ -1,0 +1,16 @@
+{
+  "n": 3336,
+  "unique": 3336,
+  "qualified": [
+    760,
+    1452,
+    897,
+    200,
+    27
+  ],
+  "predictions": 51,
+  "histories": 5000,
+  "net_outputs_finite": true,
+  "min_sources": 2,
+  "coordinate_alignment": false
+}

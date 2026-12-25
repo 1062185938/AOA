@@ -1,0 +1,1 @@
+{'s6d': [2, 3, 3, 3336], 'max_error_gap': 0.0, 'nearest_time_xy_m': [0.0, 0.06254169514751796, 0.08619133781540414, 0.25433721024552414], 'nearest_time_10cm': 3208, 'ordering': {'train': [10676, 0], 'validation': [2669, 0], 'original_train': [13345, 0], 'test': [3336, 1650]}, 'local_identical': True, 'local_m2_gap': 0.0, 'local_q1_changes': 0}

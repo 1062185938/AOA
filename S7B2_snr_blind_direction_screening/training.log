@@ -1,0 +1,76 @@
+Verified both schedules, AP-local CIR, exact M2 targets, and shared train-only CSI calibration
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+scan precomputed original sampler for 3 seeds in 8.5s
+scan B1-cos-D2-U2-h5-v0 3 seeds in 12.8s
+Validation mixed_packet/D2-U2: 0.696 m MDE
+scan B1-cos-Uniform_L25-h5-v0 3 seeds in 12.6s
+Validation mixed_packet/Uniform_L25: 0.660 m MDE
+scan B1-cos-Uniform_L50-h5-v0 3 seeds in 12.6s
+Validation mixed_packet/Uniform_L50: 0.658 m MDE
+scan B1-cos-Uniform_L25_L50-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/Uniform_L25_L50: 0.658 m MDE
+scan B1-cos-Top50-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/Top50: 0.656 m MDE
+scan B1-cos-A50%-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/A50%: 0.672 m MDE
+Validation mixed_packet/A50%-F25%: 0.672 m MDE
+scan B1-cos-A50%-F40%-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/A50%-F40%: 0.670 m MDE
+scan B1-cos-A65%-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/A65%: 0.644 m MDE
+scan B1-cos-A65%-F25%-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/A65%-F25%: 0.644 m MDE
+scan B1-cos-A65%-F40%-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/A65%-F40%: 0.657 m MDE
+scan B1-cos-S7A-SNR-Ref-h5-v0 3 seeds in 12.7s
+Validation mixed_packet/S7A-SNR-Ref: 0.654 m MDE
+scan B1-cos-D2-U2-h5-v0 3 seeds in 12.7s
+Validation independent_ap/D2-U2: 0.700 m MDE
+scan B1-cos-Uniform_L25-h5-v0 3 seeds in 12.7s
+Validation independent_ap/Uniform_L25: 0.657 m MDE
+scan B1-cos-Uniform_L50-h5-v0 3 seeds in 12.6s
+Validation independent_ap/Uniform_L50: 0.656 m MDE
+scan B1-cos-Uniform_L25_L50-h5-v0 3 seeds in 12.7s
+Validation independent_ap/Uniform_L25_L50: 0.657 m MDE
+scan B1-cos-Top50-h5-v0 3 seeds in 12.7s
+Validation independent_ap/Top50: 0.656 m MDE
+scan B1-cos-A50%-h5-v0 3 seeds in 12.6s
+Validation independent_ap/A50%: 0.658 m MDE
+Validation independent_ap/A50%-F25%: 0.658 m MDE
+scan B1-cos-A50%-F40%-h5-v0 3 seeds in 12.7s
+Validation independent_ap/A50%-F40%: 0.658 m MDE
+scan B1-cos-A65%-h5-v0 3 seeds in 12.6s
+Validation independent_ap/A65%: 0.644 m MDE
+scan B1-cos-A65%-F25%-h5-v0 3 seeds in 12.7s
+Validation independent_ap/A65%-F25%: 0.647 m MDE
+scan B1-cos-A65%-F40%-h5-v0 3 seeds in 12.6s
+Validation independent_ap/A65%-F40%: 0.647 m MDE
+scan B1-cos-S7A-SNR-Ref-h5-v0 3 seeds in 12.6s
+Validation independent_ap/S7A-SNR-Ref: 0.663 m MDE
+Validation locked {'D2-U2': 'D2-U2', 'Uniform': 'Uniform_L25_L50', 'S7A-SNR-Ref': 'S7A-SNR-Ref', 'Top50': 'Top50', 'Adaptive': 'A65%', 'Adaptive-Floor': 'A65%-F25%'}
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+formal precomputed original sampler for 10 seeds in 34.5s
+formal B1-cos-D2-U2-h5-v0 10 seeds in 33.8s
+Final mixed_packet/D2-U2: 10 predictions ready
+formal B1-cos-Uniform_L25_L50-h5-v0 10 seeds in 33.7s
+Final mixed_packet/Uniform: 10 predictions ready
+formal B1-cos-S7A-SNR-Ref-h5-v0 10 seeds in 33.8s
+Final mixed_packet/S7A-SNR-Ref: 10 predictions ready
+formal B1-cos-Top50-h5-v0 10 seeds in 33.9s
+Final mixed_packet/Top50: 10 predictions ready
+formal B1-cos-A65%-h5-v0 10 seeds in 33.9s
+Final mixed_packet/Adaptive: 10 predictions ready
+formal B1-cos-A65%-F25%-h5-v0 10 seeds in 33.9s
+Final mixed_packet/Adaptive-Floor: 10 predictions ready
+formal B1-cos-D2-U2-h5-v0 10 seeds in 33.8s
+Final independent_ap/D2-U2: 10 predictions ready
+formal B1-cos-Uniform_L25_L50-h5-v0 10 seeds in 33.9s
+Final independent_ap/Uniform: 10 predictions ready
+formal B1-cos-S7A-SNR-Ref-h5-v0 10 seeds in 33.9s
+Final independent_ap/S7A-SNR-Ref: 10 predictions ready
+formal B1-cos-Top50-h5-v0 10 seeds in 33.9s
+Final independent_ap/Top50: 10 predictions ready
+formal B1-cos-A65%-h5-v0 10 seeds in 33.9s
+Final independent_ap/Adaptive: 10 predictions ready
+formal B1-cos-A65%-F25%-h5-v0 10 seeds in 34.0s
+Final independent_ap/Adaptive-Floor: 10 predictions ready

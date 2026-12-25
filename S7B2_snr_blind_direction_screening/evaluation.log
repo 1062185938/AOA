@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7B2_snr_blind_direction_screening/evaluate_s7b2.py", line 167, in <module>
+    main()
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7B2_snr_blind_direction_screening/evaluate_s7b2.py", line 126, in main
+    truth = np.load(Path(base['data_dir'])/'UE_pos.npy')[ids,:2].astype(np.float32)
+NameError: name 'Path' is not defined. Did you mean: 'path'?
+110 distinct final predictions scored
+120 distinct final predictions scored
+S7-B2 report and four figures saved

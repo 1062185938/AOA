@@ -1,0 +1,142 @@
+{
+  "checks": {
+    "view_0": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_1": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_2": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_3": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_4": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_5": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_6": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_7": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_8": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_9": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_10": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_11": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "view_12": {
+      "max_abs": 0.0,
+      "equal": true
+    },
+    "q": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        11,
+        16681,
+        4
+      ],
+      "max_abs": 0.0,
+      "clean_difference_max": 0.0
+    },
+    "w": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        11,
+        16681,
+        4
+      ]
+    },
+    "group": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        16681
+      ]
+    },
+    "ap_levels": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        16681,
+        4
+      ]
+    },
+    "timestamp_s": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        16681
+      ]
+    },
+    "file_number": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        16681
+      ]
+    },
+    "raw_index": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        16681
+      ]
+    },
+    "train": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        10676
+      ]
+    },
+    "validation": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        2669
+      ]
+    },
+    "original_train": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        13345
+      ]
+    },
+    "test": {
+      "equal": true,
+      "different": 0,
+      "shape": [
+        3336
+      ]
+    }
+  },
+  "parser": "def parse(index, record):\n    fields = tf.io.parse_single_example(record, {key: FEATURES[key] for key in ('csi', 'time', 'snr')})\n    iq = tf.ensure_shape(tf.io.parse_tensor(fields['csi'], tf.float32), (32, 1024, 2))\n    snr = tf.ensure_shape(tf.io.parse_tensor(fields['snr'], tf.float32), (32,))\n    return index, fields['time'], tf.complex(iq[..., 0], iq[..., 1]), snr\n",
+  "original_prepare_sha256": "e6a9a7d4cb8f26261e8371f147a77c69cf0f2e9a4c8d14fa6ac3a5d85823a380"
+}

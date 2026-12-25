@@ -1,0 +1,59 @@
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+Frozen masks match S6-C and S7-A on every row
+All 90 validation predictions match their saved checkpoints and scores
+formal precomputed original sampler for 10 seeds in 34.6s
+Final snr5/D2-U2: 10 predictions, equivalent_to_B1
+formal B1-cos-D2-S7A-Fixed-h5-v0 10 seeds in 33.8s
+Final snr5/D2-S7A-Fixed: 10 predictions, new_training
+formal B1-cos-D2-Top10%-h5-v0 10 seeds in 33.8s
+Final snr5/D2-Top10%: 10 predictions, new_training
+formal B1-cos-D2-Top20%-h5-v0 10 seeds in 33.9s
+Final snr5/D2-Top20%: 10 predictions, new_training
+formal B1-cos-D2-Top30%-h5-v0 10 seeds in 33.9s
+Final snr5/D2-Top30%: 10 predictions, new_training
+formal B1-cos-D2-Top50%-h5-v0 10 seeds in 33.9s
+Final snr5/D2-Top50%: 10 predictions, new_training
+Final snr0/D2-U2: 10 predictions, equivalent_to_B1
+formal B1-cos-D2-S7A-Fixed-h5-v0 10 seeds in 33.9s
+Final snr0/D2-S7A-Fixed: 10 predictions, new_training
+formal B1-cos-D2-Top10%-h5-v0 10 seeds in 33.9s
+Final snr0/D2-Top10%: 10 predictions, new_training
+formal B1-cos-D2-Top20%-h5-v0 10 seeds in 33.9s
+Final snr0/D2-Top20%: 10 predictions, new_training
+formal B1-cos-D2-Top30%-h5-v0 10 seeds in 33.9s
+Final snr0/D2-Top30%: 10 predictions, new_training
+formal B1-cos-D2-Top50%-h5-v0 10 seeds in 33.9s
+Final snr0/D2-Top50%: 10 predictions, new_training
+Final measured/D2-U2: 10 predictions, S6B2
+formal B1-cos-D2-S7A-Fixed-h5-v0 10 seeds in 33.9s
+Final measured/D2-S7A-Fixed: 10 predictions, new_training
+formal B1-cos-D2-Top10%-h5-v0 10 seeds in 33.9s
+Final measured/D2-Top10%: 10 predictions, new_training
+formal B1-cos-D2-Top20%-h5-v0 10 seeds in 33.9s
+Final measured/D2-Top20%: 10 predictions, new_training
+formal B1-cos-D2-Top30%-h5-v0 10 seeds in 33.9s
+Final measured/D2-Top30%: 10 predictions, new_training
+formal B1-cos-D2-Top50%-h5-v0 10 seeds in 33.9s
+Final measured/D2-Top50%: 10 predictions, new_training
+Final snr15/D2-U2: 10 predictions, new_training
+formal B1-cos-D2-S7A-Fixed-h5-v0 10 seeds in 33.9s
+Final snr15/D2-S7A-Fixed: 10 predictions, new_training
+formal B1-cos-D2-Top10%-h5-v0 10 seeds in 33.9s
+Final snr15/D2-Top10%: 10 predictions, new_training
+formal B1-cos-D2-Top20%-h5-v0 10 seeds in 33.9s
+Final snr15/D2-Top20%: 10 predictions, new_training
+formal B1-cos-D2-Top30%-h5-v0 10 seeds in 33.9s
+Final snr15/D2-Top30%: 10 predictions, new_training
+formal B1-cos-D2-Top50%-h5-v0 10 seeds in 34.0s
+Final snr15/D2-Top50%: 10 predictions, new_training
+Final snr10/D2-U2: 10 predictions, S6B2
+formal B1-cos-D2-S7A-Fixed-h5-v0 10 seeds in 34.1s
+Final snr10/D2-S7A-Fixed: 10 predictions, new_training
+formal B1-cos-D2-Top10%-h5-v0 10 seeds in 33.9s
+Final snr10/D2-Top10%: 10 predictions, new_training
+formal B1-cos-D2-Top20%-h5-v0 10 seeds in 33.9s
+Final snr10/D2-Top20%: 10 predictions, new_training
+formal B1-cos-D2-Top30%-h5-v0 10 seeds in 33.9s
+Final snr10/D2-Top30%: 10 predictions, new_training
+formal B1-cos-D2-Top50%-h5-v0 10 seeds in 33.9s
+Final snr10/D2-Top50%: 10 predictions, new_training

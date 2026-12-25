@@ -1,0 +1,12 @@
+{
+  "s5d_dir": "../S5D_ap_async",
+  "output": "run01",
+  "methods": ["P2", "D2"],
+  "conditions": {
+    "R0": "Local",
+    "R1": "Independent AP common phase",
+    "R2": "Independent AP common STO",
+    "R3": "Independent phase and STO (Async)",
+    "R4": "Async with independent AP STO re-estimation"
+  }
+}

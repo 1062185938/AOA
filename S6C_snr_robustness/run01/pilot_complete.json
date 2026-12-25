@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    10,
+    11
+  ],
+  "conditions": [
+    "measured",
+    "snr10",
+    "snr0"
+  ],
+  "finite_outputs": true,
+  "zero_loss_matches_b1_exactly": true,
+  "pilot_not_used_to_select_parameters": true
+}

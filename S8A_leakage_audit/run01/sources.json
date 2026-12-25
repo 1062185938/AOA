@@ -1,0 +1,221 @@
+{
+  "exact_position": 10,
+  "same_file_dist_m": [
+    0.0,
+    0.0558871328830719,
+    0.07605798169970512,
+    0.2543370723724365
+  ],
+  "same_file_01m": 3256,
+  "test_dist_quantiles": [
+    0.0,
+    0.03854064270853996,
+    0.06891974434256554,
+    0.13121557235717773
+  ],
+  "nearest_same_file": 1769,
+  "nearest_same_file_time_s": [
+    0.23828125,
+    0.240234375,
+    0.240234375,
+    0.720703125
+  ],
+  "same_file_5s": 3336,
+  "same_file_1s": 3336,
+  "scan_file_counts": {
+    "2": [
+      2393,
+      598,
+      730
+    ],
+    "3": [
+      2886,
+      722,
+      920
+    ],
+    "4": [
+      5397,
+      1349,
+      1686
+    ]
+  },
+  "original_m2_local_max": 3.8743019104003906e-07,
+  "split_by_source": {
+    "S5B_joint_training/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S5C_bilateration_weight_validation/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S5C_geometry_ablation/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S5D_ap_async/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S5E2_async_recovery/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S6B2_soft_quality/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S6C_snr_robustness/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S6D_pair_uncertainty_loss/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S7B1_direction_recovery_training/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S7B2_snr_blind_direction_screening/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S7B3_robust_direction_loss/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    },
+    "S7C1_multiview_consistency/run01/split_indices.npz": {
+      "train": true,
+      "validation": true,
+      "original_train": true,
+      "test": true,
+      "stride5_index": true,
+      "raw_index": true,
+      "file_number": true,
+      "timestamp_s": true,
+      "validation_triplets": true
+    }
+  },
+  "scan": {
+    "shape": [
+      100,
+      3,
+      10676
+    ],
+    "hash": "8a80b6cb1d9148a285080ba563781a9efee11e10f61f815a3e0e559c5148c1f3",
+    "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "test_overlap": 0,
+    "validation_overlap": 0
+  },
+  "formal": {
+    "shape": [
+      100,
+      3,
+      13345
+    ],
+    "hash": "a3bbf134535d96e37fc84f93dd2fd5df4783f5fd5c9041d5e079fa95212c9cda",
+    "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "test_overlap": 0,
+    "validation_overlap": 2669
+  }
+}

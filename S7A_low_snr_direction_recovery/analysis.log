@@ -1,0 +1,15 @@
+measured: frozen gates, paired coverage and spatial analysis complete
+snr15: frozen gates, paired coverage and spatial analysis complete
+snr10: frozen gates, paired coverage and spatial analysis complete
+snr8: frozen gates, paired coverage and spatial analysis complete
+snr6: frozen gates, paired coverage and spatial analysis complete
+snr5: frozen gates, paired coverage and spatial analysis complete
+snr3: frozen gates, paired coverage and spatial analysis complete
+snr0: frozen gates, paired coverage and spatial analysis complete
+snr5_r60391: frozen gates, paired coverage and spatial analysis complete
+snr0_r60391: frozen gates, paired coverage and spatial analysis complete
+snr5_r70423: frozen gates, paired coverage and spatial analysis complete
+snr0_r70423: frozen gates, paired coverage and spatial analysis complete
+snr5_r71291: frozen gates, paired coverage and spatial analysis complete
+snr0_r71291: frozen gates, paired coverage and spatial analysis complete
+{'test_records': 3336, 'conditions': 14, 'policy_rows': 364, 'regions': 31, 'populated_regions': 26, 'test_used_to_select_cutoffs_or_policies': False, 'models_trained': 0}

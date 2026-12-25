@@ -1,0 +1,9 @@
+{
+  "records": 16681,
+  "test_records": 3336,
+  "correlation_rows": 3310,
+  "binned_rows": 1035,
+  "incremental_rows": 20,
+  "matched_coverage_rows": 54,
+  "training_runs": 0
+}

@@ -1,0 +1,21 @@
+{
+  "selected": {
+    "D2-U2": "D2-U2",
+    "Uniform": "Uniform_L25_L50",
+    "S7A-SNR-Ref": "S7A-SNR-Ref",
+    "Top50": "Top50",
+    "Adaptive": "A65%",
+    "Adaptive-Floor": "A65%-F25%"
+  },
+  "formal": {
+    "D2-U2": "D2-U2",
+    "Uniform": "Uniform_L25_L50",
+    "S7A-SNR-Ref": "S7A-SNR-Ref",
+    "Top50": "Top50",
+    "Adaptive": "A65%",
+    "Adaptive-Floor": "A65%-F25%"
+  },
+  "selection_metric": "pooled validation MDE, then P95, equal scenario and seed weight",
+  "extension": "controls plus adaptive candidates with lower macro MDE, wins in >=2 paired seeds and macro P95 <= U2+0.03 m",
+  "test_used": false
+}

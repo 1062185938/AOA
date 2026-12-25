@@ -1,0 +1,29 @@
+{
+  "base": "B1",
+  "direction": "none",
+  "quality": "Q0",
+  "lambda_h": 0.0,
+  "lambda_v": 0.0,
+  "seed": 17,
+  "stage": "formal",
+  "epochs_completed": 100,
+  "steps": 134,
+  "nonfinite": false,
+  "seconds": 32.108,
+  "training_backend": "packed_cuda_independent_adam",
+  "b2_reference_indices": [
+    6521,
+    4179,
+    4623,
+    4965,
+    8019,
+    4288,
+    8172,
+    7340,
+    14846,
+    8798
+  ],
+  "epoch1_triplets_sha256": "",
+  "method": "B4",
+  "coordinate_labels": 13345
+}

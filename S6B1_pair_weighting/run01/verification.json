@@ -1,0 +1,8 @@
+{
+  "test_records": 3336,
+  "validation_records": 2669,
+  "summary_rows": 330,
+  "paired_rows": 160,
+  "selected_on_validation_only": true,
+  "models_trained": 0
+}

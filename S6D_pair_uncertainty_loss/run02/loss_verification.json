@@ -1,0 +1,5 @@
+{
+  "repeated_equal_pair_targets_match_D2_loss_and_gradient": true,
+  "zero_mask_loss_and_gradient_zero": true,
+  "weight_sum_one_within_each_ap": true
+}

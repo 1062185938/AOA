@@ -1,0 +1,31 @@
+{
+  "archive_replays": [
+    {
+      "method": "P2",
+      "seed": 10,
+      "condition": "R0",
+      "bitwise_match": true
+    },
+    {
+      "method": "P2",
+      "seed": 10,
+      "condition": "R3",
+      "bitwise_match": true
+    },
+    {
+      "method": "D2",
+      "seed": 10,
+      "condition": "R0",
+      "bitwise_match": true
+    },
+    {
+      "method": "D2",
+      "seed": 10,
+      "condition": "R3",
+      "bitwise_match": true
+    }
+  ],
+  "reused_predictions": 40,
+  "new_forward_pass_predictions": 60,
+  "models_trained": 0
+}

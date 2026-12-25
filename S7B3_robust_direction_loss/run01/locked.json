@@ -1,0 +1,9 @@
+{
+  "scales": {
+    "MSE": 0,
+    "Huber": 0.4,
+    "Cauchy": 0.8
+  },
+  "criterion": "equal-weight validation MDE, tie P95",
+  "test_used": false
+}

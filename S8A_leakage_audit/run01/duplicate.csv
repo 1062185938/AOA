@@ -1,0 +1,8 @@
+key,duplicates,train,validation,test,original_train,train_val,train_test,val_test
+file_raw,0,0,0,0,0,0,0,0
+time,0,0,0,0,0,0,0,0
+stride,0,0,0,0,0,0,0,0
+S5B_feature,0,0,0,0,0,0,0,0
+Local_feature,0,0,0,0,0,0,0,0
+local_CIR,0,0,0,0,0,0,0,0
+S5B_CIR,0,0,0,0,0,0,0,0

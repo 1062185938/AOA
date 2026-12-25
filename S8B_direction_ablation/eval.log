@@ -1,0 +1,9 @@
+Scoring B1
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S8B_direction_ablation/evaluate.py", line 155, in <module>
+    if __name__=='__main__':run()
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S8B_direction_ablation/evaluate.py", line 102, in run
+    score(m,seed,y)
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S8B_direction_ablation/evaluate.py", line 87, in score
+    if hist[k] is not None:assert abs(row[k]-hist[k])<1e-4,(m,k,row[k],hist[k])
+AssertionError: ('B1', 'KNN10', 0.29262589928057553, 0.29247601918465227)

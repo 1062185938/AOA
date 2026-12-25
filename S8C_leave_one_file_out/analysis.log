@@ -1,0 +1,5 @@
+{'holdout': 2, 'train': 12960, 'test': 3721, 'paired': 730, 'steps': 130, 'nearest_s': np.float64(243.6953125), 'min_s_old': np.float64(0.23828125), 'median_s_old': np.float64(0.240234375), 'max_s_old': np.float64(0.720703125), 'median_m': 0.03731590118793777, 'median_m_paired': 0.03772270691581746, 'old_m': 0.03731967652655013, 'near10cm': 3416, 'near1m': 3721, 'multi': 1377, 'multi_frac': np.float64(0.3700618113410374), 'AP0': 801, 'AP1': 1543, 'AP2': 1054, 'AP3': 290, 'AP4': 33}
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S8C_leave_one_file_out/analysis.py", line 55, in <module>
+    assert np.array_equal(ref['truth'][s['file_number'][idx]==f],ground[ids])
+AssertionError

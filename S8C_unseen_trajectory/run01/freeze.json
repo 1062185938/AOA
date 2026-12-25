@@ -1,0 +1,19 @@
+{
+  "methods": [
+    "P2",
+    "Geometry-only",
+    "D2",
+    "S7-C3",
+    "S7-C2",
+    "S7-B3",
+    "Classical AoA"
+  ],
+  "networks": 39,
+  "samples": 7074,
+  "total": 282960,
+  "max_gap": 4.76837158203125e-06,
+  "sha256": "4a18b32e501fb7a36c0e3b821e1c62a794b20b44a4626edea1f789ca5947190c",
+  "features": "b071247389c37b35d415784502090b66ed26ee9129b863df5f7ce694fbf5a941",
+  "before_truth": true,
+  "no_optimization": true
+}

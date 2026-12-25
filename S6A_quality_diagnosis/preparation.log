@@ -1,0 +1,11 @@
+2026-12-23 01:31:22.712312: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-23 01:31:22.739778: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-23 01:31:24.153962: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-23 01:31:24.541381: I tensorflow/core/kernels/data/tf_record_dataset_op.cc:390] TFRecordDataset `buffer_size` is unspecified, default to 262144
+2026-12-23 01:32:05.742206: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+cf02: 3,721 records in five conditions, measured Local matches archive
+2026-12-23 01:32:52.718844: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+cf03: 4,528 records in five conditions, measured Local matches archive
+cf04: 8,432 records in five conditions, measured Local matches archive
+{'records': 16681, 'file_counts': {'cf02': 3721, 'cf03': 4528, 'cf04': 8432}, 'clean_local_taps_direction_gate_bitwise_match': True, 'frequency_bins': 128, 'original_split_exact': True, 'band_reference': 'AP mean over 8 channels and 128 bins', 'injected_conditions': {'measured': None, 'snr30': 30, 'snr20': 20, 'snr10': 10, 'snr0': 0}, 'noise_seed': 60127, 'complex_variance_convention': 'equal real and imaginary variance; shared realization across strengths only', 'average_unit_noise_power': 1.0000308752059937, 'window': [507, 520], 'sample_ns': 19.97767857214206}

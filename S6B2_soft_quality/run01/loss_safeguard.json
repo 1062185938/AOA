@@ -1,0 +1,5 @@
+{
+  "binary_matches_original": true,
+  "no_observations_loss_and_gradient_zero": true,
+  "all_low_confidence_fraction_of_normal_scale": 0.2
+}

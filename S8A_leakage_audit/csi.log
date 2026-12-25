@@ -1,0 +1,31 @@
+2026-12-24 22:42:50.737781: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-24 22:42:50.766151: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-24 22:42:52.196382: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+def parse(index, record):
+    fields = tf.io.parse_single_example(record, {key: FEATURES[key] for key in ('csi', 'time', 'snr')})
+    iq = tf.ensure_shape(tf.io.parse_tensor(fields['csi'], tf.float32), (32, 1024, 2))
+    snr = tf.ensure_shape(tf.io.parse_tensor(fields['snr'], tf.float32), (32,))
+    return index, fields['time'], tf.complex(iq[..., 0], iq[..., 1]), snr
+
+2026-12-24 22:42:53.540863: I tensorflow/core/kernels/data/tf_record_dataset_op.cc:390] TFRecordDataset `buffer_size` is unspecified, default to 262144
+2026-12-24 22:43:50.091007: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Aligned 2 3721 57.7
+2026-12-24 22:44:57.810474: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Aligned 3 4528 125.5
+Aligned 4 8432 251.2
+View preparation complete {'data': 'Local CIR, measured and added complex AWGN', 'levels': [20, 15, 10, 5, 0], 'record_count': 16681, 'threshold': {'family': 'Uniform', 'R_sub': 0.3719349801540375, 'R_pair': 0.7328420281410217}, 'scan_views': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'formal_views': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'assignment': 'primary noise stream by split, extra train1 only for original_train; independent mixed AP evaluation streams', 'bank_seeds': {'train0': 701337, 'train1': 704183, 'validation': 717803, 'test': 732967}, 'geometry_target': 'M2', 'angle_gates': 'S7B2 Uniform', 'stride5_key_check': True, 'seconds': 251.54722960689105, 'truth_used': False}
+0 {'max_abs': 0.0, 'equal': True}
+1 {'max_abs': 0.0, 'equal': True}
+2 {'max_abs': 0.0, 'equal': True}
+3 {'max_abs': 0.0, 'equal': True}
+4 {'max_abs': 0.0, 'equal': True}
+5 {'max_abs': 0.0, 'equal': True}
+6 {'max_abs': 0.0, 'equal': True}
+7 {'max_abs': 0.0, 'equal': True}
+8 {'max_abs': 0.0, 'equal': True}
+9 {'max_abs': 0.0, 'equal': True}
+10 {'max_abs': 0.0, 'equal': True}
+11 {'max_abs': 0.0, 'equal': True}
+12 {'max_abs': 0.0, 'equal': True}
+Complete {'equal': True, 'different': 0, 'shape': [11, 16681, 4], 'max_abs': 0.0, 'clean_difference_max': 0.0} {'equal': True, 'different': 0, 'shape': [11, 16681, 4]}

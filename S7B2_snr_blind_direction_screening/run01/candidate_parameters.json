@@ -1,0 +1,137 @@
+{
+  "D2-U2": {
+    "family": "D2-U2",
+    "R_sub": 0.9,
+    "R_pair": 0.8
+  },
+  "Uniform_L25": {
+    "family": "Uniform",
+    "R_sub": 0.3719349801540375,
+    "R_pair": 0.5239072442054749
+  },
+  "Uniform_L50": {
+    "family": "Uniform",
+    "R_sub": 0.4598691463470459,
+    "R_pair": 0.7328420281410217
+  },
+  "Uniform_L25_L50": {
+    "family": "Uniform",
+    "R_sub": 0.3719349801540375,
+    "R_pair": 0.7328420281410217
+  },
+  "Top50": {
+    "family": "Top50",
+    "global_score_cutoff": 0.4659882187843323
+  },
+  "A50%": {
+    "family": "Adaptive",
+    "retention": 0.5,
+    "context_boundaries": [
+      0.6482434272766113,
+      0.8038838505744934
+    ],
+    "conditional_score_cutoffs": [
+      0.32346111536026,
+      0.4960795044898987,
+      0.6515949368476868
+    ]
+  },
+  "A50%-F25%": {
+    "family": "Adaptive-Floor",
+    "retention": 0.5,
+    "floor_quantile": 0.25,
+    "global_score_floor": 0.2752628028392792,
+    "context_boundaries": [
+      0.6482434272766113,
+      0.8038838505744934
+    ],
+    "conditional_score_cutoffs": [
+      0.32346111536026,
+      0.4960795044898987,
+      0.6515949368476868
+    ]
+  },
+  "A50%-F40%": {
+    "family": "Adaptive-Floor",
+    "retention": 0.5,
+    "floor_quantile": 0.4,
+    "global_score_floor": 0.3850206434726715,
+    "context_boundaries": [
+      0.6482434272766113,
+      0.8038838505744934
+    ],
+    "conditional_score_cutoffs": [
+      0.32346111536026,
+      0.4960795044898987,
+      0.6515949368476868
+    ]
+  },
+  "A65%": {
+    "family": "Adaptive",
+    "retention": 0.65,
+    "context_boundaries": [
+      0.6482434272766113,
+      0.8038838505744934
+    ],
+    "conditional_score_cutoffs": [
+      0.2500065565109253,
+      0.3743685185909271,
+      0.5379718542098999
+    ]
+  },
+  "A65%-F25%": {
+    "family": "Adaptive-Floor",
+    "retention": 0.65,
+    "floor_quantile": 0.25,
+    "global_score_floor": 0.2752628028392792,
+    "context_boundaries": [
+      0.6482434272766113,
+      0.8038838505744934
+    ],
+    "conditional_score_cutoffs": [
+      0.2500065565109253,
+      0.3743685185909271,
+      0.5379718542098999
+    ]
+  },
+  "A65%-F40%": {
+    "family": "Adaptive-Floor",
+    "retention": 0.65,
+    "floor_quantile": 0.4,
+    "global_score_floor": 0.3850206434726715,
+    "context_boundaries": [
+      0.6482434272766113,
+      0.8038838505744934
+    ],
+    "conditional_score_cutoffs": [
+      0.2500065565109253,
+      0.3743685185909271,
+      0.5379718542098999
+    ]
+  },
+  "S7A-SNR-Ref": {
+    "family": "S7A-SNR-Ref",
+    "mapping": {
+      "measured": [
+        0.4598691463470459,
+        0.7328420281410217
+      ],
+      "snr15": [
+        0.4598691463470459,
+        0.7328420281410217
+      ],
+      "snr10": [
+        0.4598691463470459,
+        0.7328420281410217
+      ],
+      "snr5": [
+        0.4598691463470459,
+        0.7328420281410217
+      ],
+      "snr0": [
+        0.3719349801540375,
+        0.5239072442054749
+      ]
+    }
+  }
+}

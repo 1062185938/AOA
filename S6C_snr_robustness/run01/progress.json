@@ -1,0 +1,5477 @@
+{
+  "rows": [
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/measured/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/formal/D2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "measured",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/measured/U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr30/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr20/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr15/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr10/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr5/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/snr0/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep10",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep10/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "P2",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "P2",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "P2",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S5D_Local",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "cross",
+      "train": "measured",
+      "test": "rep5",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/cross/rep5/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "P2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr30",
+      "test": "snr30",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr30/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "P2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr20",
+      "test": "snr20",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr20/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "P2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr15",
+      "test": "snr15",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr15/D2-U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "P2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr10/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U0/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr10",
+      "test": "snr10",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "S6B2",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/formal/snr10/U2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "P2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr5",
+      "test": "snr5",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr5/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "B1",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 13,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 14,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 15,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 16,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 17,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 18,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "P2",
+      "seed": 19,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/P2/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 13,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 14,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 15,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 16,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 17,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 18,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U0",
+      "seed": 19,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 13,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed13/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 14,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed14/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 15,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed15/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 16,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed16/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 17,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed17/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 18,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed18/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "snr0",
+      "test": "snr0",
+      "method": "D2-U2",
+      "seed": 19,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/snr0/B1/seed19/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/D2-U0/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/D2-U0/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/D2-U0/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/D2-U2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/D2-U2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep10",
+      "test": "rep10",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep10/D2-U2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "B1",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "B1",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "B1",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "P2",
+      "seed": 10,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/P2/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "P2",
+      "seed": 11,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/P2/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "P2",
+      "seed": 12,
+      "source": "new_training",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/P2/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "D2-U0",
+      "seed": 10,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "D2-U0",
+      "seed": 11,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "D2-U0",
+      "seed": 12,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed12/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "D2-U2",
+      "seed": 10,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed10/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "D2-U2",
+      "seed": 11,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed11/prediction.npz"
+    },
+    {
+      "protocol": "matched",
+      "train": "rep5",
+      "test": "rep5",
+      "method": "D2-U2",
+      "seed": 12,
+      "source": "equivalent_to_B1",
+      "prediction": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/formal/rep5/B1/seed12/prediction.npz"
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,52 @@
+{
+  "data": "Local CIR, measured and added complex AWGN",
+  "levels": [
+    20,
+    15,
+    10,
+    5,
+    0
+  ],
+  "record_count": 16681,
+  "threshold": {
+    "family": "Uniform",
+    "R_sub": 0.3719349801540375,
+    "R_pair": 0.7328420281410217
+  },
+  "scan_views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "formal_views": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "assignment": "primary noise stream by split, extra train1 only for original_train; independent mixed AP evaluation streams",
+  "bank_seeds": {
+    "train0": 701337,
+    "train1": 704183,
+    "validation": 717803,
+    "test": 732967
+  },
+  "geometry_target": "M2",
+  "angle_gates": "S7B2 Uniform",
+  "stride5_key_check": true,
+  "seconds": 237.3772942670621,
+  "truth_used": false
+}

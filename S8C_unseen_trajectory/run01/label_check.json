@@ -1,0 +1,12 @@
+{
+  "prediction_sha256": "4a18b32e501fb7a36c0e3b821e1c62a794b20b44a4626edea1f789ca5947190c",
+  "records": 7074,
+  "old_rotation_max_m": 0.0,
+  "horizontal_nearest": true,
+  "ue_height": [
+    0.9254266258919055,
+    0.9373,
+    0.9509000000000001
+  ],
+  "calibration_fitted": false
+}

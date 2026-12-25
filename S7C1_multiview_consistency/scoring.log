@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7C1_multiview_consistency/score.py", line 126, in <module>
+    raise RuntimeError('Training stopped before final selection')
+RuntimeError: Training stopped before final selection
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7C1_multiview_consistency/score.py", line 128, in <module>
+    main()
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7C1_multiview_consistency/score.py", line 88, in main
+    rows=[by[m,level,z] for z in seeds]
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7C1_multiview_consistency/score.py", line 88, in <listcomp>
+    rows=[by[m,level,z] for z in seeds]
+KeyError: ('C0', 'measured', 10)

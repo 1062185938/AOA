@@ -1,0 +1,367 @@
+{
+  "rows": [
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 10,
+      "path": "run01/formal/measured/D2-U2/seed10"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 11,
+      "path": "run01/formal/measured/D2-U2/seed11"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 12,
+      "path": "run01/formal/measured/D2-U2/seed12"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 10,
+      "path": "run01/formal/measured/D2-Pair/seed10"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 11,
+      "path": "run01/formal/measured/D2-Pair/seed11"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 12,
+      "path": "run01/formal/measured/D2-Pair/seed12"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 10,
+      "path": "run01/formal/measured/W0.2/seed10"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 11,
+      "path": "run01/formal/measured/W0.2/seed11"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 12,
+      "path": "run01/formal/measured/W0.2/seed12"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 10,
+      "path": "run01/formal/snr10/D2-U2/seed10"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 11,
+      "path": "run01/formal/snr10/D2-U2/seed11"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 12,
+      "path": "run01/formal/snr10/D2-U2/seed12"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 10,
+      "path": "run01/formal/snr10/D2-Pair/seed10"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 11,
+      "path": "run01/formal/snr10/D2-Pair/seed11"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 12,
+      "path": "run01/formal/snr10/D2-Pair/seed12"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 10,
+      "path": "run01/formal/snr10/W0.2/seed10"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 11,
+      "path": "run01/formal/snr10/W0.2/seed11"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 12,
+      "path": "run01/formal/snr10/W0.2/seed12"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 13,
+      "path": "run02/formal/measured/D2-U2/seed13"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 14,
+      "path": "run02/formal/measured/D2-U2/seed14"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 15,
+      "path": "run02/formal/measured/D2-U2/seed15"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 16,
+      "path": "run02/formal/measured/D2-U2/seed16"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 17,
+      "path": "run02/formal/measured/D2-U2/seed17"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 18,
+      "path": "run02/formal/measured/D2-U2/seed18"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-U2",
+      "seed": 19,
+      "path": "run02/formal/measured/D2-U2/seed19"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 13,
+      "path": "run02/formal/measured/D2-Pair/seed13"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 14,
+      "path": "run02/formal/measured/D2-Pair/seed14"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 15,
+      "path": "run02/formal/measured/D2-Pair/seed15"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 16,
+      "path": "run02/formal/measured/D2-Pair/seed16"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 17,
+      "path": "run02/formal/measured/D2-Pair/seed17"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 18,
+      "path": "run02/formal/measured/D2-Pair/seed18"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair",
+      "seed": 19,
+      "path": "run02/formal/measured/D2-Pair/seed19"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 13,
+      "path": "run02/formal/measured/W0.2/seed13"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 14,
+      "path": "run02/formal/measured/W0.2/seed14"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 15,
+      "path": "run02/formal/measured/W0.2/seed15"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 16,
+      "path": "run02/formal/measured/W0.2/seed16"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 17,
+      "path": "run02/formal/measured/W0.2/seed17"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 18,
+      "path": "run02/formal/measured/W0.2/seed18"
+    },
+    {
+      "condition": "measured",
+      "method": "D2-Pair-W",
+      "seed": 19,
+      "path": "run02/formal/measured/W0.2/seed19"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 13,
+      "path": "run02/formal/snr10/D2-U2/seed13"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 14,
+      "path": "run02/formal/snr10/D2-U2/seed14"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 15,
+      "path": "run02/formal/snr10/D2-U2/seed15"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 16,
+      "path": "run02/formal/snr10/D2-U2/seed16"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 17,
+      "path": "run02/formal/snr10/D2-U2/seed17"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 18,
+      "path": "run02/formal/snr10/D2-U2/seed18"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-U2",
+      "seed": 19,
+      "path": "run02/formal/snr10/D2-U2/seed19"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 13,
+      "path": "run02/formal/snr10/D2-Pair/seed13"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 14,
+      "path": "run02/formal/snr10/D2-Pair/seed14"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 15,
+      "path": "run02/formal/snr10/D2-Pair/seed15"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 16,
+      "path": "run02/formal/snr10/D2-Pair/seed16"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 17,
+      "path": "run02/formal/snr10/D2-Pair/seed17"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 18,
+      "path": "run02/formal/snr10/D2-Pair/seed18"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair",
+      "seed": 19,
+      "path": "run02/formal/snr10/D2-Pair/seed19"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 13,
+      "path": "run02/formal/snr10/W0.2/seed13"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 14,
+      "path": "run02/formal/snr10/W0.2/seed14"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 15,
+      "path": "run02/formal/snr10/W0.2/seed15"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 16,
+      "path": "run02/formal/snr10/W0.2/seed16"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 17,
+      "path": "run02/formal/snr10/W0.2/seed17"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 18,
+      "path": "run02/formal/snr10/W0.2/seed18"
+    },
+    {
+      "condition": "snr10",
+      "method": "D2-Pair-W",
+      "seed": 19,
+      "path": "run02/formal/snr10/W0.2/seed19"
+    }
+  ],
+  "archived": 18,
+  "new_training": 42,
+  "validation_rerun": false
+}

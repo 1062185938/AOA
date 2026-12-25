@@ -1,0 +1,6 @@
+5 4345 True
+6 2729 True
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S8C_unseen_trajectory/labels.py", line 40, in <module>
+    from scipy.spatial import cKDTree
+ModuleNotFoundError: No module named 'scipy'

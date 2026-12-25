@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "train": 10676,
+    "validation": 2669,
+    "test": 3336,
+    "original_train": 13345
+  },
+  "test_hash": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa",
+  "validation_triplets": 2669,
+  "test_neighbors": {
+    "n": 3336,
+    "time_median_s": 0.240234375,
+    "within_1s": 3336,
+    "median_m": 0.03854064288069331,
+    "within_01m": 3329,
+    "within_1m": 3336
+  },
+  "val_neighbors": {
+    "n": 2669,
+    "time_median_s": 136.943359375,
+    "within_1s": 9,
+    "median_m": 0.05030049969065703,
+    "within_01m": 2280,
+    "within_1m": 2669
+  },
+  "gate": {
+    "family": "Uniform",
+    "R_sub": 0.3719349801540375,
+    "R_pair": 0.7328420281410217
+  },
+  "recomputed_train": [
+    0.3719349801540375,
+    0.7328420281410217
+  ],
+  "height": 0.94,
+  "ue_z_range": [
+    0.9251777674776152,
+    0.9375603467502023,
+    0.9510148929032667
+  ],
+  "test_files": {
+    "2": 730,
+    "3": 920,
+    "4": 1686
+  },
+  "single_copy": "\nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 26690 / 33362 (80%)\nMax absolute difference among violations: 11.53834823\nMax relative difference among violations: 10.5872745\n ACTUAL: array([[-3.155857, -2.554724],\n       [-3.155927, -2.554752],\n       [-3.155913, -2.55476 ],...\n DESIRED: array([[ ",
+  "changed": {
+    "train": 10676,
+    "validation": 2669,
+    "test": 0,
+    "original_train": 13345
+  }
+}

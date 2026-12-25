@@ -1,0 +1,29 @@
+{
+  "records": 16681,
+  "scanned": {
+    "cf02": 3721,
+    "cf03": 4528,
+    "cf04": 8432
+  },
+  "exact_s6a_shared_noise_and_angles": true,
+  "exact_s6b2_10db_features": true,
+  "primary_seed": 60127,
+  "independent_seed": 60391,
+  "feature_paths": {
+    "measured": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S5D_ap_async/run01/local/H.npy",
+    "snr30": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr30_H.npy",
+    "snr20": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr20_H.npy",
+    "snr15": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr15_H.npy",
+    "snr10": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6B2_soft_quality/run01/snr10_local_H.npy",
+    "snr5": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr5_H.npy",
+    "snr0": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/snr0_H.npy",
+    "rep10": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/rep10_H.npy",
+    "rep5": "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/run01/inputs/rep5_H.npy"
+  },
+  "q1_thresholds": [
+    0.9,
+    0.8,
+    10
+  ],
+  "truth_used": false
+}

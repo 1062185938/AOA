@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6D_pair_uncertainty_loss/report_s6d.py", line 227, in <module>
+    weight=weights(root)
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6D_pair_uncertainty_loss/report_s6d.py", line 120, in weights
+    np.testing.assert_allclose(w.sum(axis=-1),1.,atol=2e-7,rtol=0)
+  File "/home/dianci/miniconda3/envs/radioml_amc_clean/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 1715, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/dianci/miniconda3/envs/radioml_amc_clean/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 921, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=2e-07
+
+Mismatched elements: 79 / 133448 (0.0592%)
+Max absolute difference among violations: 2.38418579e-07
+Max relative difference among violations: 2.38418579e-07
+ ACTUAL: array([[[1., 1., 1., 1.],
+        [1., 1., 1., 1.],
+        [1., 1., 1., 1.],...
+ DESIRED: array(1.)

@@ -1,0 +1,42 @@
+{
+  "training_records": 13345,
+  "validation_already_completed": true,
+  "method_grid": [
+    "D2-U2",
+    "D2-S7A-Fixed",
+    "D2-Top10%",
+    "D2-Top20%",
+    "D2-Top30%",
+    "D2-Top50%"
+  ],
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "epochs": 100,
+  "batch_size": 100,
+  "lambda_h": 5,
+  "baseline_triplet_digests": {
+    "10": "86d5281e1416d0fcc0c382234b419f91992499ae8957fad822883083b4517a08",
+    "11": "35e08ba78b478aea5069a5e8339a7c5bb6f27d5740bee36016cf19b73af8297e",
+    "12": "e10796a97a27dddd62d3f6f3fd71b5e2d620ba5950cf48f00c10aed8ecfd68a3",
+    "13": "2362832d389d653a91d55c499656109b601d6fa7f9e417450b7e222db57300e8",
+    "14": "010132e57b918843b8c586e7366abb4b0a5973fbe8a4b3d70179292d5e97bcbf",
+    "15": "6c3724159ef03a304648796343ef4bcf813e453203071c68f41a55293eae67a6",
+    "16": "88ce8ae35ebae1dd9a4c9b647fe5baf3ad45cc9da89f38ec2c69419565934237",
+    "17": "a7537142db525728c41285d70afa1088d046011895d10b894e54fd29904e5281",
+    "18": "1e2001aa9fec9058321a8c367be48970872697b101ef9a7ddbfa6246aa5a54e7",
+    "19": "ac1dc0c1b38aa7fa5d7e63d1e74fb33d2e96e5f70092a5783517de976aad5f8a"
+  },
+  "test_parameter_selection": false,
+  "metrics_coordinates": "direct unaligned",
+  "trainer_sha256": "55a00f9f0fc0b5f7020cd0360e77ac9bd875d22952b338c50caf4515cc2f1de3"
+}

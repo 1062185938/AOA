@@ -1,0 +1,9 @@
+{
+  "formal_predictions": 84,
+  "metrics_coordinates": "direct",
+  "test_used_for_selection": false,
+  "elapsed_s": 210.38845386891626,
+  "UE_training_labels": false,
+  "features": "Local abs 416",
+  "baseline": "measured Uniform"
+}

@@ -1,0 +1,96 @@
+{
+  "paths": {
+    "measured": {
+      "U0": {
+        "10": "../S5D_ap_async/run01/local/formal/D2/seed10",
+        "11": "../S5D_ap_async/run01/local/formal/D2/seed11",
+        "12": "../S5D_ap_async/run01/local/formal/D2/seed12",
+        "13": "../S5D_ap_async/run01/local/formal/D2/seed13",
+        "14": "../S5D_ap_async/run01/local/formal/D2/seed14",
+        "15": "../S5D_ap_async/run01/local/formal/D2/seed15",
+        "16": "../S5D_ap_async/run01/local/formal/D2/seed16",
+        "17": "../S5D_ap_async/run01/local/formal/D2/seed17",
+        "18": "../S5D_ap_async/run01/local/formal/D2/seed18",
+        "19": "../S5D_ap_async/run01/local/formal/D2/seed19"
+      },
+      "U2": {
+        "10": "run01/formal/measured/U2/seed10",
+        "11": "run01/formal/measured/U2/seed11",
+        "12": "run01/formal/measured/U2/seed12",
+        "13": "run01/formal/measured/U2/seed13",
+        "14": "run01/formal/measured/U2/seed14",
+        "15": "run01/formal/measured/U2/seed15",
+        "16": "run01/formal/measured/U2/seed16",
+        "17": "run01/formal/measured/U2/seed17",
+        "18": "run01/formal/measured/U2/seed18",
+        "19": "run01/formal/measured/U2/seed19"
+      },
+      "U3": {
+        "10": "run01/formal/measured/U3/seed10",
+        "11": "run01/formal/measured/U3/seed11",
+        "12": "run01/formal/measured/U3/seed12",
+        "13": "run01/formal/measured/U3/seed13",
+        "14": "run01/formal/measured/U3/seed14",
+        "15": "run01/formal/measured/U3/seed15",
+        "16": "run01/formal/measured/U3/seed16",
+        "17": "run01/formal/measured/U3/seed17",
+        "18": "run01/formal/measured/U3/seed18",
+        "19": "run01/formal/measured/U3/seed19"
+      }
+    },
+    "snr10": {
+      "U0": {
+        "10": "run01/formal/snr10/U0/seed10",
+        "11": "run01/formal/snr10/U0/seed11",
+        "12": "run01/formal/snr10/U0/seed12",
+        "13": "run01/formal/snr10/U0/seed13",
+        "14": "run01/formal/snr10/U0/seed14",
+        "15": "run01/formal/snr10/U0/seed15",
+        "16": "run01/formal/snr10/U0/seed16",
+        "17": "run01/formal/snr10/U0/seed17",
+        "18": "run01/formal/snr10/U0/seed18",
+        "19": "run01/formal/snr10/U0/seed19"
+      },
+      "U2": {
+        "10": "run01/formal/snr10/U2/seed10",
+        "11": "run01/formal/snr10/U2/seed11",
+        "12": "run01/formal/snr10/U2/seed12",
+        "13": "run01/formal/snr10/U2/seed13",
+        "14": "run01/formal/snr10/U2/seed14",
+        "15": "run01/formal/snr10/U2/seed15",
+        "16": "run01/formal/snr10/U2/seed16",
+        "17": "run01/formal/snr10/U2/seed17",
+        "18": "run01/formal/snr10/U2/seed18",
+        "19": "run01/formal/snr10/U2/seed19"
+      },
+      "U3": {
+        "10": "run01/formal/snr10/U3/seed10",
+        "11": "run01/formal/snr10/U3/seed11",
+        "12": "run01/formal/snr10/U3/seed12",
+        "13": "run01/formal/snr10/U3/seed13",
+        "14": "run01/formal/snr10/U3/seed14",
+        "15": "run01/formal/snr10/U3/seed15",
+        "16": "run01/formal/snr10/U3/seed16",
+        "17": "run01/formal/snr10/U3/seed17",
+        "18": "run01/formal/snr10/U3/seed18",
+        "19": "run01/formal/snr10/U3/seed19"
+      }
+    }
+  },
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "archived_predictions_checked": 10,
+  "models_trained": 50,
+  "match_archived_triplets": true,
+  "training_uses_ue_labels": false
+}

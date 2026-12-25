@@ -1,0 +1,13 @@
+{
+  "seeds":[10,11,12],
+  "snr_db":[20,15,10,5,0],
+  "noise_banks":{"train0":701337,"train1":704183,"validation":717803,"test":732967},
+  "ap_assignment_seed": 77601,
+  "augmentation_seed": 729301,
+  "weights":[0.1,0.5,1.0],
+  "warmup_epochs":10,
+  "ramp_epochs":10,
+  "epochs":100,
+  "output":"run01",
+  "selection":"macro validation MDE then macro P95, across 7 conditions and 3 seeds per family"
+}

@@ -1,0 +1,16 @@
+History 2 {'file': 2, 'count': 29, 'global_taps': 0.0, 'local_taps': 0.0, 'q': 1.4901161193847656e-08, 'local_m2': 2.9802322387695312e-08, 'q1_changes': 0, 'local_gate_changes': 0}
+History 3 {'file': 3, 'count': 29, 'global_taps': 0.0, 'local_taps': 0.0, 'q': 2.9802322387695312e-08, 'local_m2': 2.9802322387695312e-08, 'q1_changes': 0, 'local_gate_changes': 0}
+History 4 {'file': 4, 'count': 29, 'global_taps': 0.0, 'local_taps': 0.0, 'q': 2.9802322387695312e-08, 'local_m2': 5.960464477539063e-08, 'q1_changes': 0, 'local_gate_changes': 0}
+RAW KEYS 5 ['pos-tachy', 'cfo', 'snr', 'csi', 'gt-interp-age-tachy', 'time']
+5 4096 7.5
+5 8192 14.5
+5 12288 21.6
+5 16384 28.8
+5 20480 36.2
+Held-out 5 {'records': 21722, 'rejected': 0, 'window_start': 0, 'passed': 21722, 'stride5': 4345}
+RAW KEYS 6 ['csi', 'cfo', 'snr', 'pos-tachy', 'gt-interp-age-tachy', 'time']
+6 4096 7.7
+6 8192 14.0
+6 12288 20.9
+Held-out 6 {'records': 13646, 'rejected': 0, 'window_start': 2, 'passed': 13646, 'stride5': 2729}
+Prepared all 7074

@@ -1,0 +1,7 @@
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+formal precomputed original sampler for 10 seeds in 35.5s
+B2 archives verified
+formal B1-none-Q0-h0-v0 10 seeds in 33.2s
+B3 saved
+formal B1-none-Q0-h0-v0 10 seeds in 32.1s
+B4 saved

@@ -1,0 +1,80 @@
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+formal precomputed original sampler for 10 seeds in 37.3s
+formal B1-none-Q0-h0-v0 2 seeds in 13.0s
+formal B1-none-Q0-h0-v0 2 seeds in 12.7s
+formal P2-none-Q0-h0-v0 2 seeds in 14.5s
+formal B1-none-Q0-h0-v0 2 seeds in 12.7s
+formal P2-none-Q0-h0-v0 2 seeds in 14.4s
+formal B1-cos-U0-h5-v0 2 seeds in 13.6s
+formal B1-cos-U2-h5-v0 2 seeds in 13.7s
+Pilot complete: finite charts, exact zero-direction equivalence to B1
+formal B1-none-Q0-h0-v0 10 seeds in 32.7s
+Matched measured/B1: new_training
+Matched measured/P2: S5D_Local
+Matched measured/D2-U0: S5D_Local
+Matched measured/D2-U2: S6B2
+Measured-to-measured: 10 paired seeds evaluated per method
+Measured-to-snr30: 10 paired seeds evaluated per method
+Measured-to-snr20: 10 paired seeds evaluated per method
+Measured-to-snr15: 10 paired seeds evaluated per method
+Measured-to-snr10: 10 paired seeds evaluated per method
+Measured-to-snr5: 10 paired seeds evaluated per method
+Measured-to-snr0: 10 paired seeds evaluated per method
+Measured-to-rep10: 3 paired seeds evaluated per method
+Measured-to-rep5: 3 paired seeds evaluated per method
+formal B1-none-Q0-h0-v0 10 seeds in 33.3s
+Matched snr30/B1: new_training
+formal P2-none-Q0-h0-v0 10 seeds in 35.3s
+Matched snr30/P2: new_training
+formal B1-cos-U0-h5-v0 10 seeds in 34.8s
+Matched snr30/D2-U0: new_training
+formal B1-cos-U2-h5-v0 10 seeds in 34.8s
+Matched snr30/D2-U2: new_training
+formal B1-none-Q0-h0-v0 10 seeds in 33.6s
+Matched snr20/B1: new_training
+formal P2-none-Q0-h0-v0 10 seeds in 34.9s
+Matched snr20/P2: new_training
+formal B1-cos-U0-h5-v0 10 seeds in 34.2s
+Matched snr20/D2-U0: new_training
+formal B1-cos-U2-h5-v0 10 seeds in 34.2s
+Matched snr20/D2-U2: new_training
+formal B1-none-Q0-h0-v0 10 seeds in 33.2s
+Matched snr15/B1: new_training
+formal P2-none-Q0-h0-v0 10 seeds in 34.8s
+Matched snr15/P2: new_training
+formal B1-cos-U0-h5-v0 10 seeds in 34.2s
+Matched snr15/D2-U0: new_training
+formal B1-cos-U2-h5-v0 10 seeds in 34.2s
+Matched snr15/D2-U2: new_training
+formal B1-none-Q0-h0-v0 10 seeds in 33.1s
+Matched snr10/B1: new_training
+formal P2-none-Q0-h0-v0 10 seeds in 35.0s
+Matched snr10/P2: new_training
+Matched snr10/D2-U0: S6B2
+Matched snr10/D2-U2: S6B2
+formal B1-none-Q0-h0-v0 10 seeds in 33.4s
+Matched snr5/B1: new_training
+formal P2-none-Q0-h0-v0 10 seeds in 34.9s
+Matched snr5/P2: new_training
+Matched snr5/D2-U0: equivalent_to_B1
+Matched snr5/D2-U2: equivalent_to_B1
+formal B1-none-Q0-h0-v0 10 seeds in 33.1s
+Matched snr0/B1: new_training
+formal P2-none-Q0-h0-v0 10 seeds in 34.9s
+Matched snr0/P2: new_training
+Matched snr0/D2-U0: equivalent_to_B1
+Matched snr0/D2-U2: equivalent_to_B1
+formal B1-none-Q0-h0-v0 3 seeds in 15.2s
+Matched rep10/B1: new_training
+formal P2-none-Q0-h0-v0 3 seeds in 16.9s
+Matched rep10/P2: new_training
+formal B1-cos-U0-h5-v0 3 seeds in 16.1s
+Matched rep10/D2-U0: new_training
+formal B1-cos-U2-h5-v0 3 seeds in 16.1s
+Matched rep10/D2-U2: new_training
+formal B1-none-Q0-h0-v0 3 seeds in 15.2s
+Matched rep5/B1: new_training
+formal P2-none-Q0-h0-v0 3 seeds in 16.9s
+Matched rep5/P2: new_training
+Matched rep5/D2-U0: equivalent_to_B1
+Matched rep5/D2-U2: equivalent_to_B1

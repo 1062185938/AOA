@@ -1,0 +1,13 @@
+{
+  "output": "run01",
+  "source": "../S6A_quality_diagnosis",
+  "training_noise": "snr10",
+  "train_seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "quality_thresholds": [0.9, 0.8, 10],
+  "u3_snr_width_db": [1, 2, 4, 8],
+  "u4_widths": [[0.02, 0.04, 2], [0.04, 0.08, 4], [0.05, 0.08, 5], [0.08, 0.16, 8]],
+  "effective_ap_weight": 0.25,
+  "min_soft_mass_ratio_vs_u0": 1.0,
+  "min_soft_kish_ratio_vs_u0": 2.0,
+  "min_mean_active_batch_weight": 0.1
+}

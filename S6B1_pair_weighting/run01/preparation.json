@@ -1,0 +1,13 @@
+{
+  "records": 16681,
+  "file_counts": {
+    "cf02": 3721,
+    "cf03": 4528,
+    "cf04": 8432
+  },
+  "candidates": 11,
+  "noise_seed": 60127,
+  "exact_s6a_noise_power_and_pair_observations": true,
+  "exact_s6a_equal_directions_and_q1": true,
+  "truth_used": false
+}

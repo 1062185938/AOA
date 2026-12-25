@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7C1_multiview_consistency/prepare.py", line 13, in <module>
+    from prepare_s6c import (tf,read_json,load_npz,C as lightspeed,array_inputs,noise,observe,
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S6C_snr_robustness/prepare_s6c.py", line 9, in <module>
+    import tensorflow as tf
+ModuleNotFoundError: No module named 'tensorflow'
+2026-12-24 22:04:29.996202: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-24 22:04:30.024828: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-24 22:04:31.461376: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7C1_multiview_consistency/prepare.py", line 134, in <module>
+    main()
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S7C1_multiview_consistency/prepare.py", line 42, in main
+    np.testing.assert_array_equal(split[key],stored[key])
+KeyError: 'train'
+2026-12-24 22:04:54.766529: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-24 22:04:54.793532: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-24 22:04:55.974222: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-24 22:04:57.231434: I tensorflow/core/kernels/data/tf_record_dataset_op.cc:390] TFRecordDataset `buffer_size` is unspecified, default to 262144
+2026-12-24 22:05:52.486125: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Aligned 2 3721 56.4
+2026-12-24 22:06:55.207456: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Aligned 3 4528 119.2
+Aligned 4 8432 237.0
+View preparation complete {'data': 'Local CIR, measured and added complex AWGN', 'levels': [20, 15, 10, 5, 0], 'record_count': 16681, 'threshold': {'family': 'Uniform', 'R_sub': 0.3719349801540375, 'R_pair': 0.7328420281410217}, 'scan_views': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'formal_views': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'assignment': 'primary noise stream by split, extra train1 only for original_train; independent mixed AP evaluation streams', 'bank_seeds': {'train0': 701337, 'train1': 704183, 'validation': 717803, 'test': 732967}, 'geometry_target': 'M2', 'angle_gates': 'S7B2 Uniform', 'stride5_key_check': True, 'seconds': 237.3772942670621, 'truth_used': False}

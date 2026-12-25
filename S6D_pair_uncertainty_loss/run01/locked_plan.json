@@ -1,0 +1,10 @@
+{
+  "floor_q": 0.2,
+  "beta": 0.04000000000000001,
+  "mde_m": 0.5841246942679087,
+  "p95_m": 1.2036723295847576,
+  "gamma": 1.0,
+  "direction_loss_weight": 5,
+  "selection": "min macro validation MDE across two conditions and three seeds, then P95, then larger beta",
+  "selected_on_validation_only": true
+}

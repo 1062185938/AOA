@@ -1,0 +1,66 @@
+{
+  "holdout": [
+    5,
+    6
+  ],
+  "historical_files": [
+    2,
+    3,
+    4
+  ],
+  "raw": "/mnt/sda2/mydata/CSI_data",
+  "strategy": "stride5 continued across the two test files; no new split, no fitting",
+  "historic": {
+    "2": 3721,
+    "3": 4528,
+    "4": 8432
+  },
+  "s7_primary": {
+    "method": "C3",
+    "weight": "0.1",
+    "MDE": "0.6082148523557753",
+    "P95": "1.2524061373301916",
+    "bias": "0.2320476332235904"
+  },
+  "selection": {
+    "weights": {
+      "C2": 0.1,
+      "C3": 0.1
+    },
+    "test_used": false,
+    "rule": "macro validation MDE then macro P95, across 7 conditions and 3 seeds per family",
+    "validation_records": 2669
+  },
+  "extra": "C2 predeclared for measured reference",
+  "calibration_hashes": [
+    "bf0b9e24a1f727aa448f6ba3441a8f24eff0c9b2d8b85f5b24e6fdf9f246b6b8",
+    "a4ed87da8a4f205d452d5c9a7c37c7e84e57c643182550a3146a8f0ed8b6a55e",
+    "932faa97ff4684c953c00124c5d29085ac536627788fbb9a43de06ed4a2ed8a6",
+    "39a95b2405563c1a8b61080f3407a67c249aec0ac02e7139b1828b271e287be2",
+    "3ed57c2c8a7603cdcb8f6a144e013722508dc5256130e0f23053105a33a6db82"
+  ],
+  "schema_hash": "9a1d3c1c8edb39691c2c28f1dba61c85d70fce95aa38bcfb2669c822cb450b5d",
+  "stride": 5,
+  "height": 0.94,
+  "rotation": [
+    [
+      0.9781476007338057,
+      -0.20791169081775931
+    ],
+    [
+      0.20791169081775931,
+      0.9781476007338057
+    ]
+  ],
+  "weights": 36,
+  "local_gate": {
+    "family": "Uniform",
+    "R_sub": 0.3719349801540375,
+    "R_pair": 0.7328420281410217
+  },
+  "quality_gate": [
+    0.9,
+    0.8,
+    10
+  ]
+}

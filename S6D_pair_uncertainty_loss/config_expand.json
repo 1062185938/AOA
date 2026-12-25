@@ -1,0 +1,10 @@
+{
+  "output": "run02",
+  "direction_source": "../S6A_quality_diagnosis",
+  "input_source": "../S6C_snr_robustness",
+  "conditions": ["measured", "snr10"],
+  "seeds": [13, 14, 15, 16, 17, 18, 19],
+  "gamma": 1.0,
+  "std_floors_q": [0.2],
+  "lambda_h": 5
+}

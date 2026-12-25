@@ -1,0 +1,6 @@
+{
+  "rows": 300,
+  "reused_s6c": 50,
+  "evaluation": "direct model coordinates",
+  "test_used_to_select": false
+}

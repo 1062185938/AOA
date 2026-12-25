@@ -1,0 +1,9 @@
+{
+  "test_records": 3336,
+  "conditions": 14,
+  "policy_rows": 364,
+  "regions": 31,
+  "populated_regions": 26,
+  "test_used_to_select_cutoffs_or_policies": false,
+  "models_trained": 0
+}

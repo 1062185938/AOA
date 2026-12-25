@@ -1,0 +1,17 @@
+{
+  "output": "run01",
+  "s6c_dir": "../S6C_snr_robustness",
+  "main_conditions": {"measured": null, "snr15": 15, "snr10": 10, "snr8": 8, "snr6": 6, "snr5": 5, "snr3": 3, "snr0": 0},
+  "independent_seeds": [60391, 70423, 71291],
+  "independent_db": [5, 0],
+  "lower_gate_reference": ["snr5", "snr0"],
+  "lower_gate_quantiles": [0.10, 0.25, 0.50, 0.70, 0.80, 0.90, 0.95, 0.98, 0.99],
+  "rank_fractions": [0.01, 0.05, 0.10, 0.20, 0.30],
+  "validation_min_observations": 40,
+  "validation_max_angle_mae_deg": 5,
+  "validation_max_angle_p95_deg": 15,
+  "accurate_angle_deg": 10,
+  "region_size_m": 2,
+  "reported_region_min_records": 20,
+  "region_coverage_reference": 0.1
+}

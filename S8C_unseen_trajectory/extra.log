@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/dianci/projects/channel_charting/DICHASUS_AoA/S8C_unseen_trajectory/audit_extra.py", line 64, in <module>
+    mh=hashlib.sha256(gmask[old_split['original_train']].tobytes()).hexdigest()
+NameError: name 'gmask' is not defined

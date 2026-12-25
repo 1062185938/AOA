@@ -1,0 +1,98 @@
+{
+  "records": 16681,
+  "file_counts": {
+    "cf02": 3721,
+    "cf03": 4528,
+    "cf04": 8432
+  },
+  "states": {
+    "measured": {
+      "db": null,
+      "noise_seed": null,
+      "family": "main"
+    },
+    "snr15": {
+      "db": 15,
+      "noise_seed": 60127,
+      "family": "main"
+    },
+    "snr10": {
+      "db": 10,
+      "noise_seed": 60127,
+      "family": "main"
+    },
+    "snr8": {
+      "db": 8,
+      "noise_seed": 60127,
+      "family": "main"
+    },
+    "snr6": {
+      "db": 6,
+      "noise_seed": 60127,
+      "family": "main"
+    },
+    "snr5": {
+      "db": 5,
+      "noise_seed": 60127,
+      "family": "main"
+    },
+    "snr3": {
+      "db": 3,
+      "noise_seed": 60127,
+      "family": "main"
+    },
+    "snr0": {
+      "db": 0,
+      "noise_seed": 60127,
+      "family": "main"
+    },
+    "snr5_r60391": {
+      "db": 5,
+      "noise_seed": 60391,
+      "family": "independent"
+    },
+    "snr0_r60391": {
+      "db": 0,
+      "noise_seed": 60391,
+      "family": "independent"
+    },
+    "snr5_r70423": {
+      "db": 5,
+      "noise_seed": 70423,
+      "family": "independent"
+    },
+    "snr0_r70423": {
+      "db": 0,
+      "noise_seed": 70423,
+      "family": "independent"
+    },
+    "snr5_r71291": {
+      "db": 5,
+      "noise_seed": 71291,
+      "family": "independent"
+    },
+    "snr0_r71291": {
+      "db": 0,
+      "noise_seed": 71291,
+      "family": "independent"
+    }
+  },
+  "reused_s6c": {
+    "measured": "measured",
+    "snr15": "snr15",
+    "snr10": "snr10",
+    "snr5": "snr5",
+    "snr0": "snr0",
+    "snr5_r60391": "rep5"
+  },
+  "exact_replay_checks": [
+    "snr5",
+    "snr5_r60391"
+  ],
+  "exact_s6c_split": true,
+  "q1_phase_thresholds": [
+    0.9,
+    0.8
+  ],
+  "truth_used": false
+}

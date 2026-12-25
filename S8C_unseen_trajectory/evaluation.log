@@ -1,0 +1,32 @@
+/home/dianci/miniconda3/envs/radioml_amc_clean/lib/python3.10/site-packages/numpy/_core/_methods.py:223: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+/home/dianci/miniconda3/envs/radioml_amc_clean/lib/python3.10/site-packages/numpy/_core/_methods.py:215: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Start cf05 4345
+cf05 0 P2 1.6956538368490726
+cf05 5 P2 2.186703236643389
+cf05 10 Geometry-only 0.7064469507588816
+cf05 15 Geometry-only 0.7399198775608273
+cf05 20 D2 0.4417260090024871
+cf05 25 D2 0.4629345271779401
+cf05 30 S7-C3 0.6393777869411547
+cf05 35 S7-C2 0.5400802244150326
+Start cf06 2729
+cf06 0 P2 0.8095504477038209
+cf06 5 P2 6.333327643628572
+cf06 10 Geometry-only 0.6477054837972349
+cf06 15 Geometry-only 0.6506046543182556
+cf06 20 D2 0.44387019937325917
+cf06 25 D2 0.4433796717879991
+cf06 30 S7-C3 0.5247969253644946
+cf06 35 S7-C2 0.5308122406619965
+Start combined 7074
+combined 0 P2 1.3538138384072584
+combined 5 P2 3.7863834750746252
+combined 10 Geometry-only 0.6837857317401745
+combined 15 Geometry-only 0.7054639482098267
+combined 20 D2 0.442553192423725
+combined 25 D2 0.45539067640621983
+combined 30 S7-C3 0.5951749072065342
+combined 35 S7-C2 0.5365048317571253
+All scored 21

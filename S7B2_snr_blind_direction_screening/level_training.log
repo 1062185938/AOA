@@ -1,0 +1,104 @@
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+scan precomputed original sampler for 3 seeds in 9.2s
+Validation measured/D2-U2: 0.538 m MDE
+scan B1-cos-Uniform_L25_L50-h5-v0 3 seeds in 13.0s
+Validation measured/Uniform_L25_L50: 0.511 m MDE
+Validation measured/S7A-SNR-Ref: 0.501 m MDE
+scan B1-cos-Top50-h5-v0 3 seeds in 12.7s
+Validation measured/Top50: 0.489 m MDE
+scan B1-cos-A65%-h5-v0 3 seeds in 12.7s
+Validation measured/A65%: 0.495 m MDE
+scan B1-cos-A65%-F25%-h5-v0 3 seeds in 12.7s
+Validation measured/A65%-F25%: 0.497 m MDE
+Validation snr15/D2-U2: 0.547 m MDE
+scan B1-cos-Uniform_L25_L50-h5-v0 3 seeds in 12.7s
+Validation snr15/Uniform_L25_L50: 0.516 m MDE
+Validation snr15/S7A-SNR-Ref: 0.517 m MDE
+scan B1-cos-Top50-h5-v0 3 seeds in 12.7s
+Validation snr15/Top50: 0.497 m MDE
+scan B1-cos-A65%-h5-v0 3 seeds in 12.7s
+Validation snr15/A65%: 0.495 m MDE
+scan B1-cos-A65%-F25%-h5-v0 3 seeds in 12.7s
+Validation snr15/A65%-F25%: 0.497 m MDE
+Validation snr10/D2-U2: 0.651 m MDE
+scan B1-cos-Uniform_L25_L50-h5-v0 3 seeds in 12.7s
+Validation snr10/Uniform_L25_L50: 0.548 m MDE
+Validation snr10/S7A-SNR-Ref: 0.541 m MDE
+scan B1-cos-Top50-h5-v0 3 seeds in 12.7s
+Validation snr10/Top50: 0.539 m MDE
+scan B1-cos-A65%-h5-v0 3 seeds in 12.7s
+Validation snr10/A65%: 0.527 m MDE
+scan B1-cos-A65%-F25%-h5-v0 3 seeds in 12.7s
+Validation snr10/A65%-F25%: 0.531 m MDE
+Validation snr5/D2-U2: 9.469 m MDE
+scan B1-cos-Uniform_L25_L50-h5-v0 3 seeds in 12.7s
+Validation snr5/Uniform_L25_L50: 0.626 m MDE
+Validation snr5/S7A-SNR-Ref: 0.629 m MDE
+scan B1-cos-Top50-h5-v0 3 seeds in 12.7s
+Validation snr5/Top50: 0.644 m MDE
+scan B1-cos-A65%-h5-v0 3 seeds in 12.7s
+Validation snr5/A65%: 0.610 m MDE
+scan B1-cos-A65%-F25%-h5-v0 3 seeds in 12.7s
+Validation snr5/A65%-F25%: 0.615 m MDE
+Validation snr0/D2-U2: 12.631 m MDE
+scan B1-cos-Uniform_L25_L50-h5-v0 3 seeds in 12.7s
+Validation snr0/Uniform_L25_L50: 0.842 m MDE
+Validation snr0/S7A-SNR-Ref: 0.838 m MDE
+scan B1-cos-Top50-h5-v0 3 seeds in 12.7s
+Validation snr0/Top50: 2.134 m MDE
+scan B1-cos-A65%-h5-v0 3 seeds in 12.7s
+Validation snr0/A65%: 0.825 m MDE
+scan B1-cos-A65%-F25%-h5-v0 3 seeds in 12.7s
+Validation snr0/A65%-F25%: 0.831 m MDE
+{"counts": [10676, 2669, 3336], "fit_steps": {"scan": 107, "formal": 134}, "crosscheck": "exact sample keys against S5-A, exact original P2 test order, CSI feature shape and fixed deployment rotation", "legacy_source_sha256": {"cc_helpers.py": "c5b12c53d553db278a28209dce3fdc8b7f20057311b8e70d57b68f438843de1e", "loss_helpers.py": "2acadb5ebf0c4d7548a1275a5f31b650403932e3e18d2f1949477611e9c09380", "nn_models.py": "327a92de4bdf24a4c33742cc282134f7baa6d64a789221ec7a6853e32272458e", "parameter.py": "12e1e8f0f8f1e25b08bf5346cf73070ea7dea6094dc7a8604f6f27dbe9fc2c0c"}, "pytorch": "2.5.1+cu124", "gpu": "NVIDIA GeForce RTX 3060", "dataset": "/mnt/sda2/mydata/ChannelCharting_RealWorld_processed/rev2-sto-corrected/stride5", "test_index_sha256": "2ae427bc3ad8802030e4ee4028fabeda78346a37f54169135e961693654772fa"}
+formal precomputed original sampler for 10 seeds in 34.1s
+Final measured/D2-U2: 10 predictions ready
+formal B1-cos-Uniform_L25_L50-h5-v0 10 seeds in 33.9s
+Final measured/Uniform: 10 predictions ready
+Final measured/S7A-SNR-Ref: 10 predictions ready
+formal B1-cos-Top50-h5-v0 10 seeds in 33.9s
+Final measured/Top50: 10 predictions ready
+formal B1-cos-A65%-h5-v0 10 seeds in 33.9s
+Final measured/Adaptive: 10 predictions ready
+formal B1-cos-A65%-F25%-h5-v0 10 seeds in 33.9s
+Final measured/Adaptive-Floor: 10 predictions ready
+Final snr15/D2-U2: 10 predictions ready
+formal B1-cos-Uniform_L25_L50-h5-v0 10 seeds in 33.9s
+Final snr15/Uniform: 10 predictions ready
+Final snr15/S7A-SNR-Ref: 10 predictions ready
+formal B1-cos-Top50-h5-v0 10 seeds in 33.9s
+Final snr15/Top50: 10 predictions ready
+formal B1-cos-A65%-h5-v0 10 seeds in 33.9s
+Final snr15/Adaptive: 10 predictions ready
+formal B1-cos-A65%-F25%-h5-v0 10 seeds in 33.9s
+Final snr15/Adaptive-Floor: 10 predictions ready
+Final snr10/D2-U2: 10 predictions ready
+formal B1-cos-Uniform_L25_L50-h5-v0 10 seeds in 33.9s
+Final snr10/Uniform: 10 predictions ready
+Final snr10/S7A-SNR-Ref: 10 predictions ready
+formal B1-cos-Top50-h5-v0 10 seeds in 33.9s
+Final snr10/Top50: 10 predictions ready
+formal B1-cos-A65%-h5-v0 10 seeds in 33.9s
+Final snr10/Adaptive: 10 predictions ready
+formal B1-cos-A65%-F25%-h5-v0 10 seeds in 33.9s
+Final snr10/Adaptive-Floor: 10 predictions ready
+Final snr5/D2-U2: 10 predictions ready
+formal B1-cos-Uniform_L25_L50-h5-v0 10 seeds in 33.9s
+Final snr5/Uniform: 10 predictions ready
+Final snr5/S7A-SNR-Ref: 10 predictions ready
+formal B1-cos-Top50-h5-v0 10 seeds in 33.9s
+Final snr5/Top50: 10 predictions ready
+formal B1-cos-A65%-h5-v0 10 seeds in 33.9s
+Final snr5/Adaptive: 10 predictions ready
+formal B1-cos-A65%-F25%-h5-v0 10 seeds in 33.9s
+Final snr5/Adaptive-Floor: 10 predictions ready
+Final snr0/D2-U2: 10 predictions ready
+formal B1-cos-Uniform_L25_L50-h5-v0 10 seeds in 33.9s
+Final snr0/Uniform: 10 predictions ready
+Final snr0/S7A-SNR-Ref: 10 predictions ready
+formal B1-cos-Top50-h5-v0 10 seeds in 33.9s
+Final snr0/Top50: 10 predictions ready
+formal B1-cos-A65%-h5-v0 10 seeds in 33.9s
+Final snr0/Adaptive: 10 predictions ready
+formal B1-cos-A65%-F25%-h5-v0 10 seeds in 33.9s
+Final snr0/Adaptive-Floor: 10 predictions ready

@@ -1,0 +1,11 @@
+{
+  "conditions":["measured","snr0","mixed_packet","independent_ap"],
+  "screens":["Uniform","Adaptive-Floor"],
+  "seeds":[10,11,12],
+  "scales":[0.15,0.4,0.8],
+  "outlier_cos":0.25,
+  "diagnostic_angle_deg":10,
+  "practical_min_m":0.03,
+  "practical_fraction":0.05,
+  "p95_tolerance":0.03
+}

@@ -1,0 +1,150 @@
+{
+  "selection_split": "validation",
+  "selection_condition": "snr10",
+  "soft_selection": "min weighted MAE among eligible; weighted P95 then larger mass for width ties",
+  "eligibility": "mass >= U0 and Kish coverage >= 2*U0 on 10 dB validation",
+  "reference": "U0",
+  "training_methods": [
+    "U0",
+    "U2",
+    "U3"
+  ],
+  "training_states": [
+    "measured",
+    "snr10"
+  ],
+  "methods": {
+    "U0": {
+      "widths": [],
+      "validation_noise_metrics": {
+        "method": "U0",
+        "widths": "[]",
+        "eligible_for_soft_selection": 0,
+        "observations": 10676,
+        "positive_observations": 175,
+        "support": 0.01639190708130386,
+        "support_ge_cutoff": 0.01639190708130386,
+        "confidence_mass": 0.01639190708130386,
+        "kish_coverage": 0.01639190708130386,
+        "per_record_weighted_ap_mean": 0.06556762754917145,
+        "records_with_effective_ap": 0.06294492319220682,
+        "mean_confidence_positive": 1.0,
+        "confidence_p05": 0.0,
+        "confidence_median": 0.0,
+        "confidence_p95": 0.0,
+        "unweighted_active_mae_deg": 2.242604970932007,
+        "unweighted_active_p95_deg": 5.268738746643066,
+        "weighted_mae_deg": 2.242605063742293,
+        "weighted_p95_deg": 5.3529276847839355,
+        "effective_subset_mae_deg": 2.242604970932007
+      }
+    },
+    "U1": {
+      "widths": [],
+      "validation_noise_metrics": {
+        "method": "U1",
+        "widths": "[]",
+        "eligible_for_soft_selection": 1,
+        "observations": 10676,
+        "positive_observations": 10676,
+        "support": 1.0,
+        "support_ge_cutoff": 1.0,
+        "confidence_mass": 1.0,
+        "kish_coverage": 1.0,
+        "per_record_weighted_ap_mean": 4.0,
+        "records_with_effective_ap": 1.0,
+        "mean_confidence_positive": 1.0,
+        "confidence_p05": 1.0,
+        "confidence_median": 1.0,
+        "confidence_p95": 1.0,
+        "unweighted_active_mae_deg": 9.338452339172363,
+        "unweighted_active_p95_deg": 41.667545318603516,
+        "weighted_mae_deg": 9.338453106902602,
+        "weighted_p95_deg": 41.6681022644043,
+        "effective_subset_mae_deg": 9.338452339172363
+      }
+    },
+    "U2": {
+      "widths": [],
+      "validation_noise_metrics": {
+        "method": "U2",
+        "widths": "[]",
+        "eligible_for_soft_selection": 1,
+        "observations": 10676,
+        "positive_observations": 1824,
+        "support": 0.1708505058074185,
+        "support_ge_cutoff": 0.1708505058074185,
+        "confidence_mass": 0.1708505058074185,
+        "kish_coverage": 0.1708505058074185,
+        "per_record_weighted_ap_mean": 0.6834020018577576,
+        "records_with_effective_ap": 0.538029224428625,
+        "mean_confidence_positive": 1.0,
+        "confidence_p05": 0.0,
+        "confidence_median": 0.0,
+        "confidence_p95": 1.0,
+        "unweighted_active_mae_deg": 2.9016878604888916,
+        "unweighted_active_p95_deg": 8.38514232635498,
+        "weighted_mae_deg": 2.9016880334435102,
+        "weighted_p95_deg": 8.390345573425293,
+        "effective_subset_mae_deg": 2.9016878604888916
+      }
+    },
+    "U3": {
+      "widths": [
+        1
+      ],
+      "validation_noise_metrics": {
+        "method": "U3",
+        "widths": "[1]",
+        "eligible_for_soft_selection": 1,
+        "observations": 10676,
+        "positive_observations": 1824,
+        "support": 0.1708505058074185,
+        "support_ge_cutoff": 0.15146122143124766,
+        "confidence_mass": 0.06486730743234481,
+        "kish_coverage": 0.15920795846778038,
+        "per_record_weighted_ap_mean": 0.25946924090385437,
+        "records_with_effective_ap": 0.48295241663544397,
+        "mean_confidence_positive": 0.3796728849411011,
+        "confidence_p05": 0.0,
+        "confidence_median": 0.0,
+        "confidence_p95": 0.43988898396492004,
+        "unweighted_active_mae_deg": 2.9016878604888916,
+        "unweighted_active_p95_deg": 8.38514232635498,
+        "weighted_mae_deg": 2.750215833722544,
+        "weighted_p95_deg": 7.7703776359558105,
+        "effective_subset_mae_deg": 2.707979440689087
+      }
+    },
+    "U4": {
+      "widths": [
+        0.02,
+        0.04,
+        2
+      ],
+      "validation_noise_metrics": {
+        "method": "U4",
+        "widths": "[0.02, 0.04, 2]",
+        "eligible_for_soft_selection": 1,
+        "observations": 10676,
+        "positive_observations": 10676,
+        "support": 1.0,
+        "support_ge_cutoff": 0.11305732484076433,
+        "confidence_mass": 0.06532060499944202,
+        "kish_coverage": 0.2448920802393922,
+        "per_record_weighted_ap_mean": 0.26128241419792175,
+        "records_with_effective_ap": 0.3851629823904084,
+        "mean_confidence_positive": 0.06532060354948044,
+        "confidence_p05": 5.334750152044777e-17,
+        "confidence_median": 0.0012640920467674732,
+        "confidence_p95": 0.35429567098617554,
+        "unweighted_active_mae_deg": 9.338452339172363,
+        "unweighted_active_p95_deg": 41.667545318603516,
+        "weighted_mae_deg": 2.909322234717823,
+        "weighted_p95_deg": 8.111520767211914,
+        "effective_subset_mae_deg": 2.472459316253662
+      }
+    }
+  },
+  "test_used_for_selection": false
+}

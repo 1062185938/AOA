@@ -1,0 +1,22 @@
+[
+  {
+    "method": "P2",
+    "seed": 10,
+    "absolute_difference": {
+      "TW": 0.0,
+      "CT": 0.0,
+      "KS": 0.0,
+      "RD": 0.0
+    }
+  },
+  {
+    "method": "D2",
+    "seed": 10,
+    "absolute_difference": {
+      "TW": 0.0,
+      "CT": 0.0,
+      "KS": 0.0,
+      "RD": 0.0
+    }
+  }
+]

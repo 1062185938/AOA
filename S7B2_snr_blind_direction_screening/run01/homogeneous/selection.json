@@ -1,0 +1,20 @@
+{
+  "selected": {
+    "D2-U2": "D2-U2",
+    "Uniform": "Uniform_L25_L50",
+    "S7A-SNR-Ref": "S7A-SNR-Ref",
+    "Top50": "Top50",
+    "Adaptive": "A65%",
+    "Adaptive-Floor": "A65%-F25%"
+  },
+  "formal": {
+    "D2-U2": "D2-U2",
+    "Uniform": "Uniform_L25_L50",
+    "S7A-SNR-Ref": "S7A-SNR-Ref",
+    "Top50": "Top50",
+    "Adaptive": "A65%",
+    "Adaptive-Floor": "A65%-F25%"
+  },
+  "calibration": "same pooled blind parameters as the two mixed scenarios",
+  "test_used": false
+}

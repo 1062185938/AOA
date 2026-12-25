@@ -1,0 +1,14 @@
+{
+  "output": "run01",
+  "source": "../S6A_quality_diagnosis",
+  "quality_source": "../S6B2_soft_quality",
+  "main_conditions": {"measured": null, "snr30": 30, "snr20": 20, "snr15": 15, "snr10": 10, "snr5": 5, "snr0": 0},
+  "independent_conditions": {"rep10": 10, "rep5": 5},
+  "independent_seed": 60391,
+  "pilot_conditions": ["measured", "snr10", "snr0"],
+  "pilot_seeds": [10, 11],
+  "formal_seeds": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "independent_seeds": [10, 11, 12],
+  "methods": ["B1", "P2", "D2-U0", "D2-U2"],
+  "metric_workers": 3
+}

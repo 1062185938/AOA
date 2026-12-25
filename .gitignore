@@ -4,3 +4,27 @@
 # Python 缓存
 __pycache__/
 *.pyc
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Experimental data
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.tfrecord
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Cache
+__pycache__/
+*.pyc
+events.out.tfevents.*

@@ -1,0 +1,11 @@
+2026-12-24 22:50:59.997264: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-24 22:51:00.026893: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-12-24 22:51:01.488944: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-24 22:51:02.388719: I tensorflow/core/kernels/data/tf_record_dataset_op.cc:390] TFRecordDataset `buffer_size` is unspecified, default to 262144
+2026-12-24 22:51:30.480243: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Reconstructed 2
+2026-12-24 22:52:11.727262: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Reconstructed 3
+Reconstructed 4
+{'teacher': {'different': 1975, 'max_abs': 4.172325134277344e-07, 'mean_abs': 3.2890506984628587e-10}, 'gate_changes': 0, 'features': {'different': 0, 'max_abs': 0.0, 'mean_abs': 0.0}, 'taps': {'different': 0, 'max_abs': 0.0, 'mean_abs': 0.0}, 'independent_tap_max': 0.0, 'independent_no_ap': 212}

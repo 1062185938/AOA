@@ -1,0 +1,21 @@
+{
+  "output": "run01",
+  "s5d_dir": "../S5D_ap_async",
+  "s5a_dir": "../S5A_geometry_loss",
+  "s1_dir": "../S1_raw_geometry/run01",
+  "noise_seed": 60127,
+  "noise_conditions": {
+    "measured": null,
+    "snr30": 30,
+    "snr20": 20,
+    "snr10": 10,
+    "snr0": 0
+  },
+  "tap_window": [507, 520],
+  "q1_thresholds": [0.90, 0.80, 10],
+  "quantile_bins": 5,
+  "keep_fractions": [0.25, 0.50, 0.75],
+  "bootstrap_block_s": 20,
+  "bootstrap_draws": 1000,
+  "bootstrap_seed": 62102
+}

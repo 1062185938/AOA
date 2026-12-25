@@ -1,0 +1,27 @@
+{
+  "selection": "pooled validation Q1 MAE, then P95, then closer to equal weights",
+  "shared_parameters_across_noise": true,
+  "test_used_for_selection": false,
+  "validation_records": 2669,
+  "q1_observations_by_condition": {
+    "measured": 3817,
+    "snr30": 3806,
+    "snr20": 3695,
+    "snr10": 175,
+    "snr0": 0
+  },
+  "methods": {
+    "equal": {
+      "parameter": 0.0,
+      "validation_q1_mae_deg": 3.1877554346401524
+    },
+    "inverse_residual": {
+      "parameter": 40.0,
+      "validation_q1_mae_deg": 3.2230719441148197
+    },
+    "r_sub": {
+      "parameter": 0.5,
+      "validation_q1_mae_deg": 3.1925356216008547
+    }
+  }
+}

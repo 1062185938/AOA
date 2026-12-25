@@ -1,0 +1,2 @@
+Locked validation plan {'equal': {'parameter': 0.0, 'validation_q1_mae_deg': 3.1877554346401524}, 'inverse_residual': {'parameter': 40.0, 'validation_q1_mae_deg': 3.2230719441148197}, 'r_sub': {'parameter': 0.5, 'validation_q1_mae_deg': 3.1925356216008547}}
+330 metric rows and 160 paired summaries saved
